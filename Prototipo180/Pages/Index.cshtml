@@ -1,0 +1,406 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<!-- ===================== HERO ===================== -->
+<section class="hero reveal" id="inicio" aria-label="Hero">
+    <!-- Capa de superposición -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+        <!-- Logo superior -->
+        <div class="hero-top">
+            <img src="~/images/logo-mark.webp" alt="Profit 180 marca" class="logo-mark">
+        </div>
+
+        <!-- Título principal -->
+        <h1 class="hero-title">Transforma tu vida <span class="degree">180<span class="degree-symbol">°</span></span></h1>
+        <p class="lead">Planes integrales de entrenamiento, nutrición y psicología — elegante, directo y efectivo.</p>
+
+        <!-- Video principal -->
+        <div class="hero-media">
+            <div class="video-frame" aria-hidden="false">
+                <video id="heroVideo" playsinline muted controls loop preload="metadata" poster="~/images/poster.webp">
+                    <source src="~/videos/PROFITVIDEOPRESENTACION.MP4" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+            </div>
+        </div>
+
+        <!-- Botones de acción -->
+        <div class="hero-cta">
+            <a class="btn" href="#equipo">Conoce al Equipo</a>
+            <a class="btn btn-outline" href="#servicios">Nuestros Servicios</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== INTRO ===================== -->
+<section class="intro-section reveal" id="intro">
+    <div class="intro-content">
+        <h2>Nuestra Misión</h2>
+        <h2>.</h2>
+        <p>Integramos nutrición, psicología y educación física con un enfoque basado en evidencia para generar cambios sostenibles. Diseño elegante, metodología rigurosa.</p>
+    </div>
+
+    <div class="intro-visual">
+        <img src="~/images/logoprofitblanco.webp" alt="Marca Profit 180" class="intro-visual-img">
+    </div>
+</section>
+
+<!-- ===================== SERVICIOS ===================== -->
+<section class="services" id="servicios">
+    <div class="container">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <p class="section-sub">Tres pilares para una transformación completa</p>
+        <div class="services-grid">
+
+            <!-- Servicio 1: Entrenamiento -->
+            <div class="service-card">
+                <div class="service-content">
+                    <h2>Entrenamiento Personalizado</h2>
+                    <p class="service-description">Planes de entrenamiento adaptados a tus objetivos específicos</p>
+
+                    <div class="service-details">
+                        <p><strong>Ofrecemos entrenamiento especializado en:</strong></p>
+
+                        <div class="training-location">
+                            <div class="location-icon"><i class="fas fa-dumbbell"></i></div>
+                            <div>
+                                <h3>Gimnasio</h3>
+                                <ul>
+                                    <li>Fisicoculturismo</li>
+                                    <li>Powerlifting</li>
+                                    <li>Funcional</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="training-location">
+                            <div class="location-icon"><i class="fas fa-home"></i></div>
+                            <div>
+                                <h3>Casa</h3>
+                                <ul>
+                                    <li>Entrenamiento con peso corporal</li>
+                                    <li>Rutinas con equipamiento básico</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="training-location">
+                            <div class="location-icon"><i class="fas fa-tree"></i></div>
+                            <div>
+                                <h3>Parque</h3>
+                                <ul>
+                                    <li>Calistenia</li>
+                                    <li>Entrenamiento al aire libre</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sports-specialties">
+                            <h3>Especialidades deportivas:</h3>
+                            <div class="sports-tags">
+                                <span>Fútbol</span>
+                                <span>Tenis</span>
+                                <span>Natación</span>
+                                <span>Voleibol</span>
+                                <span>Baloncesto</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 2: Nutrición -->
+            <div class="service-card">
+                <div class="service-content">
+                    <h2>Plan Nutricional</h2>
+                    <p class="service-description">Nutrición personalizada según tus objetivos y preferencias</p>
+
+                    <div class="service-details">
+                        <ul class="nutrition-features">
+                            <li><i class="fas fa-check-circle"></i> Plan 100% personalizado según tus gustos</li>
+                            <li><i class="fas fa-check-circle"></i> Adaptado a tus horarios y rutina</li>
+                            <li><i class="fas fa-check-circle"></i> Listas de compras fáciles de seguir</li>
+                            <li><i class="fas fa-check-circle"></i> Recetas prácticas y deliciosas</li>
+                        </ul>
+
+                        <div class="nutrition-goals">
+                            <h3>Enfocado en:</h3>
+                            <ul>
+                                <li><i class="fas fa-arrow-up"></i> Aumento de masa muscular</li>
+                                <li><i class="fas fa-arrow-down"></i> Reducción de grasa</li>
+                                <li><i class="fas fa-heartbeat"></i> Mejora de salud</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 3: Psicología -->
+            <div class="service-card">
+                <div class="service-content">
+                    <h2>Psicología Deportiva</h2>
+                    <p class="service-description">Fortalecimiento mental para maximizar tu rendimiento</p>
+
+                    <div class="service-details">
+                        <p>Nuestro compromiso es mejorar tu rendimiento mediante:</p>
+
+                        <div class="psychology-methods">
+                            <div class="method">
+                                <div class="method-icon"><i class="fas fa-bullseye"></i></div>
+                                <div>
+                                    <h3>Enfoque</h3>
+                                    <p>Técnicas para mantener la concentración en tus objetivos</p>
+                                </div>
+                            </div>
+
+                            <div class="method">
+                                <div class="method-icon"><i class="fas fa-fire"></i></div>
+                                <div>
+                                    <h3>Motivación</h3>
+                                    <p>Estrategias para mantener la constancia</p>
+                                </div>
+                            </div>
+
+                            <div class="method">
+                                <div class="method-icon"><i class="fas fa-medal"></i></div>
+                                <div>
+                                    <h3>Rendimiento</h3>
+                                    <p>Preparación mental para competencias</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="psychology-benefits">
+                            <h3>Beneficios:</h3>
+                            <ul>
+                                <li>Mayor adherencia a tus rutinas</li>
+                                <li>Manejo de presión y estrés</li>
+                                <li>Visualización de objetivos</li>
+                                <li>Confianza en tus capacidades</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================== EQUIPO ===================== -->
+<section id="equipo" class="trainers reveal">
+    <div class="container">
+        <h2 class="section-title">Nuestro Equipo</h2>
+        <div class="trainers-grid">
+
+            <!-- Entrenador 1 -->
+            <div class="trainer-card reveal-sm" onclick="abrirPopup('popup-sebastian')">
+                <div class="trainer-img"><img src="~/images/sebastianfoto.webp" alt="Sebastián"></div>
+                <div class="trainer-info">
+                    <h3>Sebastián Castaño Merchan</h3>
+                    <div class="specialization">Entrenador Personal, Deportivo y Funcional</div>
+                    <p class="bio-short">Actividad Fisica para la salud y Psicologia deportiva</p>
+                </div>
+            </div>
+
+            <!-- Entrenador 2 -->
+            <div class="trainer-card reveal-sm" onclick="abrirPopup('popup-ricardo')">
+                <div class="trainer-img"><img src="~/images/ricardofoto.webp" alt="Manuel"></div>
+                <div class="trainer-info">
+                    <h3>Manuel Ricardo Martinez</h3>
+                    <div class="specialization">Entrenador Deportivo</div>
+                    <p class="bio-short">Direccion técnica formativa y Futbol</p>
+                </div>
+            </div>
+
+            <!-- Psicólogo -->
+            <div class="trainer-card reveal-sm" onclick="abrirPopup('popup-diego')">
+                <div class="trainer-img"><img src="~/images/diegofoto.webp" alt="Diego"></div>
+                <div class="trainer-info">
+                    <h3>Diego Andres Muriel</h3>
+                    <div class="specialization">Entrenador deportivo, Preparador fisico y Psicologo</div>
+                    <p class="bio-short">Mentalidad deportiva</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pop-ups -->
+<div class="overlay" id="popup-sebastian">
+    <div class="popup">
+        <div class="popup-content">
+            <!-- Imagen -->
+            <img src="~/images/sebastianfoto.webp" alt="Sebastián">
+
+            <!-- Texto -->
+            <div class="popup-text">
+                <h2>Sebastián Castaño Merchan</h2>
+                <p>
+                    Si lo que buscas es potenciar tu rendimiento físico-deportivo, y tu mente para alcanzar tus metas y objetivos,
+                    con Sebastián lo lograras; con más de dos años de experiencia, se especializa en trabajo de acondicionamiento
+                    físico, fuerza, fútbol, natación y rendimiento mental. Certificado internacionalmente en ciencias del deporte,
+                    recreación y actividad física para la salud, más la entrega, disciplina y pasión que pone Sebastian en cada entrenamiento
+                    o intervención contigo, tu vida cambiará.
+                </p>
+
+                <p><strong>Especialidades</strong></p>
+                <ul>
+                    <li>Futbol</li>
+                    <li>Natación</li>
+                    <li>Acondicionamiento</li>
+                    <li>Fuerza</li>
+                    <li>Hipertrofia</li>
+                    <li>Rendimiento Mental</li>
+                </ul>
+
+                <p><strong>Certificaciones</strong></p>
+                <ul>
+                    <li>USTA - Congreso internacional de ciencias del deporte, recreación y actividad física</li>
+                    <li>SIAF - seminario internacional act física para la salud</li>
+                    <li>UNAL / U Libre - Historia de la educacion Fisica</li>
+                </ul>
+
+                <button class="close-btn-pop-up" onclick="cerrarPopup('popup-sebastian')">&times;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="popup-ricardo">
+    <div class="popup">
+        <div class="popup-content">
+            <!-- Imagen -->
+            <img src="~/images/ricardofoto.webp" alt="Manuel">
+
+            <!-- Texto -->
+            <div class="popup-text">
+                <h2>Manuel Ricardo Martinez</h2>
+                <p>
+                    Con más de 2 años de experiencia, Ricardo es capaz de llevar tu rendimiento en fútbol al máximo nivel, sea que desees aprender
+                    o competir en él, sea de forma individual o en equipo, aquí es donde lograras tu meta. Certificado por la liga de fútbol de
+                    Bogotá en metodología táctico-cognitiva, y en ciencias del deporte, más la dedicación y la pasión de Ricardo, no te faltara
+                    nada para ser un gran deportista y persona.
+                </p>
+
+                <p><strong>Especialidades</strong></p>
+                <ul>
+                    <li>Futbol</li>
+                    <li>Direccion tecnica formativa</li>
+                    <li>Futfitness</li>
+                </ul>
+
+                <p><strong>Certificaciones</strong></p>
+                <ul>
+                    <li>Liga de fútbol de bogotá- Fútbol base</li>
+                    <li>Licencia C- Entrenador</li>
+                    <li>USTA- Congreso internacional de ciencias del deporte, recreación y actividad física</li>
+                    <li>SIAF- seminario internacional act física para la salud</li>
+                </ul>
+
+                <button class="close-btn-pop-up" onclick="cerrarPopup('popup-ricardo')">&times;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="popup-diego">
+    <div class="popup">
+        <div class="popup-content">
+            <img src="~/images/diegofoto.webp" alt="Diego">
+            <div class="popup-text">
+                <h2>Diego Andres Muriel</h2>
+                <p><strong>Psicólogo Deportivo</strong></p>
+                <p>Enfocado en el desarrollo de la mentalidad deportiva, manejo de la presión y técnicas de concentración para alto rendimiento.</p>
+                <button class="close-btn-pop-up" onclick="cerrarPopup('popup-diego')">&times;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===================== CTA ===================== -->
+<section id="cta" class="cta reveal">
+    <div class="container">
+        <h2>¿Listo para transformar tu vida?</h2>
+        <p>Agenda tu primera sesión gratuita.</p>
+        <a class="btn btn-ghost" href="#contacto">Agendar sesión gratuita</a>
+    </div>
+</section>
+
+<section id="contacto" class="contact reveal">
+    <div class="container">
+        <h2 class="section-title">Conéctate con Nosotros</h2>
+        <p class="section-sub">Estamos aquí para ayudarte en tu transformación</p>
+
+        <div class="contact-grid">
+            <!-- Redes Sociales -->
+            <div class="contact-social">
+                <div class="social-header">
+                    <i class="fas fa-share-alt icon"></i>
+                    <h3>Síguenos en Redes</h3>
+                </div>
+
+                <div class="social-buttons">
+                    <a href="https://wa.me/1234567890?text=Hola,%20estoy%20interesado%20en%20sus%20servicios" class="social-btn whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+
+                    <a href="https://instagram.com/bienestardeportivo" class="social-btn instagram-btn">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+57 300 123 4567</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@profit180.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa -->
+            <div class="contact-map">
+                <div class="map-header">
+                    <i class="fas fa-map-marker-alt icon"></i>
+                    <h3>Nuestra Ubicación</h3>
+                </div>
+
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d-75.56185558573445!3d6.201505645493878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e468280f9f9d6a5%3A0x3b8d1a9e4a0e5b0d!2sCentro%20Comercial%20San%20Diego!5e0!3m2!1ses!2sco!4v1620000000000!5m2!1ses!2sco"
+                            allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+                <div class="location-info">
+                    <div class="location-item">
+                        <i class="fas fa-building"></i>
+                        <span>Amsterdam Plaza</span>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-road"></i>
+                        <span>Calle Good Playball Del Este</span>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Lun-Vie: 6:00 AM - 10:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Script para el año actual en el footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>

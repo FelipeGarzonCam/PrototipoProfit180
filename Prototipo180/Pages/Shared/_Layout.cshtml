@@ -1,0 +1,86 @@
+﻿@* Pages/Shared/_Layout.cshtml — versión corregida *@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Transforma tu vida 180°</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet"
+          href="~/css/styles.css"
+          asp-append-version="true" />
+</head>
+
+<body>
+    <!-- ======= HEADER ======= -->
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav-container">
+                <!-- Logo -->
+                <a asp-page="/Index" class="logo">
+                    <img src="~/images/logoprofitverde.webp"
+                         alt="180° Logo"
+                         class="logo-img--small" />
+                    <span class="logo-text">Transforma tu vida 180°</span>
+                </a>
+
+                <!-- Navegación -->
+                <div class="nav-menu">
+                    <a asp-page="/Index">Inicio</a>
+                    <a asp-page="/Services">Servicios</a>
+                    <a asp-page="/Booking">Reservar</a>
+                    <partial name="_LoginPartial" />
+                </div>
+
+                <!-- Botón móvil -->
+                <button class="mobile-toggle" aria-label="Menú">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======= CONTENIDO ======= -->
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <!-- ======= FOOTER ======= -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Transforma tu vida 180°</h4>
+                    <p>Planes integrales de entrenamiento, nutrición y psicología</p>
+                </div>
+
+                <div>
+                    <h4>Enlaces</h4>
+                    <a asp-page="/Index">Inicio</a>
+                    <a asp-page="/Services">Servicios</a>
+                    <a asp-page="/Booking">Reservar</a>
+                </div>
+
+                <div>
+                    <h4>Contacto</h4>
+                    <p><i class="fab fa-whatsapp"></i> WhatsApp</p>
+                    <p><i class="fab fa-instagram"></i> Instagram</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS personalizado -->
+    <script src="~/js/main.js"
+            asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

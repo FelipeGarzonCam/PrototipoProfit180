@@ -1,0 +1,63 @@
+﻿@page
+@model Prototipo180.Pages.RegisterModel
+@{
+    ViewData["Title"] = "Registro de Usuario";
+}
+
+<div class="auth-section">
+    <!-- Clase existente en tu CSS para centrar y estilizar auth -->
+    <div class="auth-card">
+        <!-- Card con fondo semi-transparente y borde sutil -->
+        <h2>Registro de Usuario</h2>  <!-- Título centrado, texto blanco -->
+        <form method="post" class="auth-form">
+            <!-- Form con estilos implícitos -->
+            <div asp-validation-summary="ModelOnly" class="validation-summary"></div>  <!-- Validaciones con estilo rojo suave -->
+
+            <div class="form-row">
+                <!-- Row para nombre y apellido, como en tu CSS de registro -->
+                <div class="form-group">
+                    <label asp-for="Input.FirstName" class="form-label">Nombre</label>
+                    <input asp-for="Input.FirstName" class="form-control" placeholder="Ingresa tu nombre" />
+                    <span asp-validation-for="Input.FirstName" class="validation-message"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Input.LastName" class="form-label">Apellido</label>
+                    <input asp-for="Input.LastName" class="form-control" placeholder="Ingresa tu apellido" />
+                    <span asp-validation-for="Input.LastName" class="validation-message"></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Input.Email" class="form-label">Correo Electrónico</label>
+                <input asp-for="Input.Email" class="form-control" type="email" placeholder="ejemplo@correo.com" />
+                <span asp-validation-for="Input.Email" class="validation-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Input.Password" class="form-label">Contraseña</label>
+                <input asp-for="Input.Password" class="form-control" type="password" placeholder="Mínimo 6 caracteres" />
+                <span asp-validation-for="Input.Password" class="validation-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Input.ConfirmPassword" class="form-label">Confirmar Contraseña</label>
+                <input asp-for="Input.ConfirmPassword" class="form-control" type="password" placeholder="Repite tu contraseña" />
+                <span asp-validation-for="Input.ConfirmPassword" class="validation-message"></span>
+            </div>
+
+            <button type="submit" class="btn-register">
+                <!-- Botón con estilo verde acorde a services -->
+                Crear Cuenta
+            </button>
+        </form>
+
+        <div class="auth-links">
+            <!-- Links centrados, con color primary -->
+            <p>¿Ya tienes cuenta? <a href="/Account/Login">Inicia sesión aquí</a></p>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />  <!-- Scripts de validación estándar -->
+}
