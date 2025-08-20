@@ -17,8 +17,28 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\DiegoMINI.jpg",
+      "PackagePath": "staticwebassets\\images\\DiegoMINI.jpg"
+    },
+    {
       "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.webp",
       "PackagePath": "staticwebassets\\images\\Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.webp"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\JuanMINI.jpg",
+      "PackagePath": "staticwebassets\\images\\JuanMINI.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\ManuelMINI.jpg",
+      "PackagePath": "staticwebassets\\images\\ManuelMINI.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.jpg",
+      "PackagePath": "staticwebassets\\images\\SebastianMINI.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.png",
+      "PackagePath": "staticwebassets\\images\\SebastianMINI.png"
     },
     {
       "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\diegofoto.webp",
@@ -71,6 +91,22 @@
     {
       "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\sebastianfoto.webp",
       "PackagePath": "staticwebassets\\images\\sebastianfoto.webp"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\DiegoMINI.webp",
+      "PackagePath": "staticwebassets\\images\\trainers\\DiegoMINI.webp"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\JuanMINI.webp",
+      "PackagePath": "staticwebassets\\images\\trainers\\JuanMINI.webp"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\ManuelMINI.webp",
+      "PackagePath": "staticwebassets\\images\\trainers\\ManuelMINI.webp"
+    },
+    {
+      "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\SebastianMINI.webp",
+      "PackagePath": "staticwebassets\\images\\trainers\\SebastianMINI.webp"
     },
     {
       "Id": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\js\\main.js",

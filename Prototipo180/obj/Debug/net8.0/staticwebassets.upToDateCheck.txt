@@ -2,7 +2,9 @@ wwwroot\css\site.css
 wwwroot\css\styles.css
 wwwroot\favicon.ico
 wwwroot\images\diegofoto.webp
+wwwroot\images\DiegoMINI.jpg
 wwwroot\images\Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.webp
+wwwroot\images\JuanMINI.jpg
 wwwroot\images\logo photo.png 16png.webp
 wwwroot\images\logo photo.png 7png.webp
 wwwroot\images\logo photo.png 9png.webp
@@ -13,8 +15,15 @@ wwwroot\images\logoprofitblanco.webp
 wwwroot\images\logoprofitnegro.webp
 wwwroot\images\logoprofitverde.webp
 wwwroot\images\logoprotifazul.webp
+wwwroot\images\ManuelMINI.jpg
 wwwroot\images\ricardofoto.webp
 wwwroot\images\sebastianfoto.webp
+wwwroot\images\SebastianMINI.jpg
+wwwroot\images\SebastianMINI.png
+wwwroot\images\trainers\DiegoMINI.webp
+wwwroot\images\trainers\JuanMINI.webp
+wwwroot\images\trainers\ManuelMINI.webp
+wwwroot\images\trainers\SebastianMINI.webp
 wwwroot\js\main.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap.css

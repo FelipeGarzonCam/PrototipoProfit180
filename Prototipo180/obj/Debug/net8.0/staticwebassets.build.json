@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "FGNy8f4REJP0Hx3lWf30G8Mvm45qfnphteBlCJPSXnw=",
+  "Hash": "B0HJwtfqkJY4Ug9qVkDzBUN2KHqTF+hX3RVmmOU5RYA=",
   "Source": "Prototipo180",
   "BasePath": "_content/Prototipo180",
   "Mode": "Default",
@@ -1403,6 +1403,27 @@
       "OriginalItemSpec": "wwwroot\\images\\diegofoto.webp"
     },
     {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\DiegoMINI.jpg",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/DiegoMINI#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "glrl4s9c2w",
+      "Integrity": "DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\DiegoMINI.jpg"
+    },
+    {
       "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.webp",
       "SourceId": "Prototipo180",
       "SourceType": "Discovered",
@@ -1422,6 +1443,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.webp"
+    },
+    {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\JuanMINI.jpg",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/JuanMINI#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "qwnc6xdlhh",
+      "Integrity": "Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\JuanMINI.jpg"
     },
     {
       "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\logo photo.png 16png.webp",
@@ -1634,6 +1676,27 @@
       "OriginalItemSpec": "wwwroot\\images\\logoprotifazul.webp"
     },
     {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\ManuelMINI.jpg",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/ManuelMINI#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2vqz8ik8ug",
+      "Integrity": "vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\ManuelMINI.jpg"
+    },
+    {
       "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\ricardofoto.webp",
       "SourceId": "Prototipo180",
       "SourceType": "Discovered",
@@ -1674,6 +1737,132 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\sebastianfoto.webp"
+    },
+    {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.jpg",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/SebastianMINI#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ncawlu8659",
+      "Integrity": "Z2n34jk64bcisMhaCed23k6eEAAB59uAWMdaDbCf/xE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\SebastianMINI.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.png",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/SebastianMINI#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bmtybbnw4s",
+      "Integrity": "jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\SebastianMINI.png"
+    },
+    {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\DiegoMINI.webp",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/trainers/DiegoMINI#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "z7aj9l39bp",
+      "Integrity": "gbi//akdTOKVaNmN3UQgxhs52euRfpGpKdgnmmnn0OI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\trainers\\DiegoMINI.webp"
+    },
+    {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\JuanMINI.webp",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/trainers/JuanMINI#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ibri37mtg1",
+      "Integrity": "MqbepG20H9K6qSi+I0yWErp257j7v5eaQi2Sn+G4oR8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\trainers\\JuanMINI.webp"
+    },
+    {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\ManuelMINI.webp",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/trainers/ManuelMINI#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "c3fb9sf55x",
+      "Integrity": "KOqqw7rwMXIdF8krrbtbU0BOBR2Mbea+h9s1/aB7S2E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\trainers\\ManuelMINI.webp"
+    },
+    {
+      "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\SebastianMINI.webp",
+      "SourceId": "Prototipo180",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\",
+      "BasePath": "_content/Prototipo180",
+      "RelativePath": "images/trainers/SebastianMINI#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "swfykbbo5j",
+      "Integrity": "9Cr15O1FloSi3Dmw3sdl2tmrctz0jUjI2CeBrnvG0SE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\trainers\\SebastianMINI.webp"
     },
     {
       "Identity": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\js\\main.js",
@@ -5465,6 +5654,88 @@
       ]
     },
     {
+      "Route": "images/DiegoMINI.glrl4s9c2w.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\DiegoMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:02:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "glrl4s9c2w"
+        },
+        {
+          "Name": "label",
+          "Value": "images/DiegoMINI.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8="
+        }
+      ]
+    },
+    {
+      "Route": "images/DiegoMINI.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\DiegoMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:02:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8="
+        }
+      ]
+    },
+    {
       "Route": "images/Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.fxk6r40fv3.webp",
       "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.webp",
       "Selectors": [],
@@ -5543,6 +5814,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-jQUcY8SYU7vK/6+lPL1ZKePwsjUFxtSm+tW/gjSo6ZE="
+        }
+      ]
+    },
+    {
+      "Route": "images/JuanMINI.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\JuanMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33144"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:03:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M="
+        }
+      ]
+    },
+    {
+      "Route": "images/JuanMINI.qwnc6xdlhh.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\JuanMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33144"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:03:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "qwnc6xdlhh"
+        },
+        {
+          "Name": "label",
+          "Value": "images/JuanMINI.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M="
         }
       ]
     },
@@ -6367,6 +6720,88 @@
       ]
     },
     {
+      "Route": "images/ManuelMINI.2vqz8ik8ug.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\ManuelMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32373"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:01:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2vqz8ik8ug"
+        },
+        {
+          "Name": "label",
+          "Value": "images/ManuelMINI.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM="
+        }
+      ]
+    },
+    {
+      "Route": "images/ManuelMINI.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\ManuelMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32373"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:01:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM="
+        }
+      ]
+    },
+    {
       "Route": "images/ricardofoto.5b2qs3g4i1.webp",
       "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\ricardofoto.webp",
       "Selectors": [],
@@ -6527,6 +6962,498 @@
         {
           "Name": "integrity",
           "Value": "sha256-iiCmLUUnIrQ9VmAcSOHZPIMFyqB2Bm8RItbJGF9F/30="
+        }
+      ]
+    },
+    {
+      "Route": "images/SebastianMINI.bmtybbnw4s.png",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "193173"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 15:58:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bmtybbnw4s"
+        },
+        {
+          "Name": "label",
+          "Value": "images/SebastianMINI.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU="
+        }
+      ]
+    },
+    {
+      "Route": "images/SebastianMINI.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "26249"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z2n34jk64bcisMhaCed23k6eEAAB59uAWMdaDbCf/xE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:00:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z2n34jk64bcisMhaCed23k6eEAAB59uAWMdaDbCf/xE="
+        }
+      ]
+    },
+    {
+      "Route": "images/SebastianMINI.ncawlu8659.jpg",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "26249"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z2n34jk64bcisMhaCed23k6eEAAB59uAWMdaDbCf/xE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:00:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ncawlu8659"
+        },
+        {
+          "Name": "label",
+          "Value": "images/SebastianMINI.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z2n34jk64bcisMhaCed23k6eEAAB59uAWMdaDbCf/xE="
+        }
+      ]
+    },
+    {
+      "Route": "images/SebastianMINI.png",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\SebastianMINI.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "193173"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 15:58:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/DiegoMINI.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\DiegoMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12800"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gbi//akdTOKVaNmN3UQgxhs52euRfpGpKdgnmmnn0OI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:05:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-gbi//akdTOKVaNmN3UQgxhs52euRfpGpKdgnmmnn0OI="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/DiegoMINI.z7aj9l39bp.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\DiegoMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12800"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gbi//akdTOKVaNmN3UQgxhs52euRfpGpKdgnmmnn0OI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:05:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "z7aj9l39bp"
+        },
+        {
+          "Name": "label",
+          "Value": "images/trainers/DiegoMINI.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-gbi//akdTOKVaNmN3UQgxhs52euRfpGpKdgnmmnn0OI="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/JuanMINI.ibri37mtg1.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\JuanMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19962"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MqbepG20H9K6qSi+I0yWErp257j7v5eaQi2Sn+G4oR8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:06:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ibri37mtg1"
+        },
+        {
+          "Name": "label",
+          "Value": "images/trainers/JuanMINI.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MqbepG20H9K6qSi+I0yWErp257j7v5eaQi2Sn+G4oR8="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/JuanMINI.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\JuanMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19962"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MqbepG20H9K6qSi+I0yWErp257j7v5eaQi2Sn+G4oR8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:06:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MqbepG20H9K6qSi+I0yWErp257j7v5eaQi2Sn+G4oR8="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/ManuelMINI.c3fb9sf55x.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\ManuelMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16960"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KOqqw7rwMXIdF8krrbtbU0BOBR2Mbea+h9s1/aB7S2E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:06:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c3fb9sf55x"
+        },
+        {
+          "Name": "label",
+          "Value": "images/trainers/ManuelMINI.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KOqqw7rwMXIdF8krrbtbU0BOBR2Mbea+h9s1/aB7S2E="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/ManuelMINI.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\ManuelMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16960"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KOqqw7rwMXIdF8krrbtbU0BOBR2Mbea+h9s1/aB7S2E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:06:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KOqqw7rwMXIdF8krrbtbU0BOBR2Mbea+h9s1/aB7S2E="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/SebastianMINI.swfykbbo5j.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\SebastianMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13230"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9Cr15O1FloSi3Dmw3sdl2tmrctz0jUjI2CeBrnvG0SE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:05:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "swfykbbo5j"
+        },
+        {
+          "Name": "label",
+          "Value": "images/trainers/SebastianMINI.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9Cr15O1FloSi3Dmw3sdl2tmrctz0jUjI2CeBrnvG0SE="
+        }
+      ]
+    },
+    {
+      "Route": "images/trainers/SebastianMINI.webp",
+      "AssetFile": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\images\\trainers\\SebastianMINI.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13230"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9Cr15O1FloSi3Dmw3sdl2tmrctz0jUjI2CeBrnvG0SE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:05:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9Cr15O1FloSi3Dmw3sdl2tmrctz0jUjI2CeBrnvG0SE="
         }
       ]
     },

@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.AspNetCore.Authorization;
 using Prototipo180.Services;
 using System.ComponentModel.DataAnnotations;
-using Microsoft.AspNetCore.Authorization;
 
 namespace Prototipo180.Pages;
 
-[Authorize] // Asegura que solo usuarios autenticados puedan ver esta página
+[Authorize] // Requiere autenticación
 public class CalendarModel : PageModel
 {
     private readonly ICalendarService _calendarService;
@@ -16,73 +16,56 @@ public class CalendarModel : PageModel
         _calendarService = calendarService;
     }
 
-    // --- Propiedades para la Vista (vinculadas al formulario) ---
-
-    [BindProperty]
-    public int SelectedTrainer { get; set; } = 1; // Preselecciona el primer entrenador
-
-    [BindProperty, Required(ErrorMessage = "La fecha y hora son requeridas.")]
-    [Display(Name = "Fecha y Hora")]
-    public DateTime AppointmentDateTime { get; set; }
-
-    [BindProperty, Required(ErrorMessage = "El teléfono es requerido.")]
-    [Phone(ErrorMessage = "El formato del teléfono no es válido.")]
-    [Display(Name = "Teléfono de Contacto")]
-    public string Phone { get; set; } = string.Empty;
-
-    [BindProperty, Required]
-    [Display(Name = "Especialidad")]
-    public string Specialty { get; set; } = "PersonalTraining";
+    [BindProperty] public int SelectedTrainer { get; set; }
+    [BindProperty] public string Specialty { get; set; } = string.Empty;
+    [BindProperty, Required] public DateTime AppointmentDateTime { get; set; }
+    [BindProperty, Required] public string Phone { get; set; } = string.Empty;
 
     public string? StatusMessage { get; set; }
 
-    // --- Datos para la UI (no del formulario) ---
-
-    public List<TrainerDto> Trainers { get; } = new()
-    {
-        new(1, "Andrea López", "Fuerza & HIIT"),
-        new(2, "Carlos Mejía", "Nutrición"),
-        new(3, "Sofía Ramírez", "Psicología Deportiva")
-    };
-
-    // --- Handlers ---
-
     public void OnGet()
     {
-        // Se ejecuta cuando la página carga por primera vez
-        // Podemos pre-llenar la fecha si queremos
-        AppointmentDateTime = DateTime.Now.AddDays(1);
+        // Página se carga vacía, la selección se hace por JavaScript
+    }
+
+    public async Task<IActionResult> OnGetEventsAsync(int trainerId)
+    {
+        try
+        {
+            var events = await _calendarService.GetUpcomingEventsAsync(User, trainerId);
+            var eventItems = events.Select(e => new
+            {
+                title = e.Summary,
+                start = e.Start.DateTime ?? DateTime.Parse(e.Start.Date),
+                end = e.End.DateTime ?? DateTime.Parse(e.End.Date)
+            });
+            return new JsonResult(eventItems);
+        }
+        catch (Exception ex)
+        {
+            return BadRequest(new { message = ex.Message });
+        }
     }
 
     public async Task<IActionResult> OnPostAsync()
     {
         if (!ModelState.IsValid)
         {
-            // Si el formulario no es válido, se vuelve a mostrar con los errores
             return Page();
         }
 
         try
         {
-            // Llama al servicio para crear el evento en Google Calendar
             var eventId = await _calendarService.CreateAppointmentAsync(
-                User,
-                SelectedTrainer,
-                AppointmentDateTime,
-                Phone,
-                Specialty);
+                User, SelectedTrainer, AppointmentDateTime, Phone, Specialty);
 
-            StatusMessage = $"¡Cita creada con éxito! El ID de tu reserva es: {eventId}";
+            StatusMessage = $"¡Cita confirmada! ID de reserva: {eventId}";
         }
         catch (Exception ex)
         {
-            // Manejo de errores en caso de que la API de Google falle
-            StatusMessage = $"Error al crear la cita: {ex.Message}. Inténtalo de nuevo.";
+            StatusMessage = $"Error: {ex.Message}";
         }
 
         return Page();
     }
-
-    // --- DTO Auxiliar (solo para la UI) ---
-    public record TrainerDto(int Id, string Name, string Specialty);
 }
