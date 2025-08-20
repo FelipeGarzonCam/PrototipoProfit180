@@ -1,67 +1,74 @@
-﻿using Google.Apis.Auth.AspNetCore3;
-using Google.Apis.Calendar.v3;
-using GoogleCalendarApi = Google.Apis.Calendar.v3.CalendarService;
+﻿using Google.Apis.Auth.OAuth2;
+using Google.Apis.Calendar.v3;           // modelos y enums
 using Google.Apis.Calendar.v3.Data;
 using Google.Apis.Services;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Logging;
 using System.Security.Claims;
 
 namespace Prototipo180.Services;
 
-public class CalendarService : ICalendarService
+// ── IMPORTANTE ──
+//   1) NO vuelvas a llamar a tu clase distinta de este archivo “CalendarService”
+//   2) Inyéctala como Singleton en Program.cs
+public sealed class CalendarService : ICalendarService
 {
-    private readonly IGoogleAuthProvider _auth;
+    private readonly ILogger<CalendarService> _log;
+    private readonly Google.Apis.Calendar.v3.CalendarService _g;   // cliente oficial
     private readonly IConfiguration _cfg;
 
-    public CalendarService(IGoogleAuthProvider auth, IConfiguration cfg)
+    public CalendarService(IConfiguration cfg, ILogger<CalendarService> log)
     {
-        _auth = auth;
         _cfg = cfg;
+        _log = log;
+
+        var keyPath = _cfg["GoogleCalendar:ServiceAccountKeyPath"];
+
+        var cred = GoogleCredential.FromFile(keyPath)
+                                   .CreateScoped(
+                                     Google.Apis.Calendar.v3.CalendarService.Scope.Calendar);
+
+        _g = new Google.Apis.Calendar.v3.CalendarService(
+             new BaseClientService.Initializer
+             {
+                 HttpClientInitializer = cred,
+                 ApplicationName = "Profit 180"
+             });
     }
 
-    private string GetCalendarId(int trainerId)
-        => _cfg[$"GoogleCalendar:Calendars:{trainerId}"];
-
-    private async Task<GoogleCalendarApi> GetClientAsync(ClaimsPrincipal user)
+    public async Task<IList<Event>> GetUpcomingEventsAsync(
+        ClaimsPrincipal _, int trainerId)
     {
-        // ✅ CORRECTO - Pasa null como primer parámetro y CancellationToken como segundo
-        var cred = await _auth.GetCredentialAsync(null, CancellationToken.None)
-                   ?? throw new InvalidOperationException("Credencial de Google no encontrada.");
+        var cal = _cfg[$"GoogleCalendar:Calendars:{trainerId}"] ?? "primary";
 
-        return new GoogleCalendarApi(
-            new BaseClientService.Initializer
-            {
-                HttpClientInitializer = cred,
-                ApplicationName = "Prototipo 180"
-            });
-    }
-
-
-    public async Task<IList<Event>> GetUpcomingEventsAsync(ClaimsPrincipal user, int trainerId)
-    {
-        var svc = await GetClientAsync(user);
-        var req = svc.Events.List(GetCalendarId(trainerId));
-        req.TimeMin = DateTime.UtcNow;
-        req.MaxResults = 50;
+        var req = _g.Events.List(cal);
         req.SingleEvents = true;
+        req.ShowDeleted = false;
+        req.TimeMin = DateTime.UtcNow;
+        req.TimeMax = DateTime.UtcNow.AddDays(30);
+        req.MaxResults = 100;
         req.OrderBy = EventsResource.ListRequest.OrderByEnum.StartTime;
 
-        return (await req.ExecuteAsync()).Items ?? [];
+        return (await req.ExecuteAsync()).Items ?? new List<Event>();
     }
 
     public async Task<string> CreateAppointmentAsync(
-        ClaimsPrincipal user, int trainerId,
-        DateTime dateTime, string phone, string specialty)
+        ClaimsPrincipal user,
+        int trainerId,
+        DateTime at,
+        string phone,
+        string specialty)
     {
-        var svc = await GetClientAsync(user);
-        var newEvt = new Event
+        var cal = _cfg[$"GoogleCalendar:Calendars:{trainerId}"] ?? "primary";
+
+        var ev = new Event
         {
-            Summary = $"{specialty} – Cliente",
-            Description = $"Teléfono: {phone}",
-            Start = new EventDateTime { DateTime = dateTime },
-            End = new EventDateTime { DateTime = dateTime.AddMinutes(60) }
+            Summary = $"Cita: {specialty}",
+            Description = $"Cliente: {user.Identity?.Name ?? "Invitado"}\nTeléfono: {phone}",
+            Start = new EventDateTime { DateTime = at, TimeZone = "America/Bogota" },
+            End = new EventDateTime { DateTime = at.AddMinutes(60), TimeZone = "America/Bogota" }
         };
 
-        var inserted = await svc.Events.Insert(newEvt, GetCalendarId(trainerId)).ExecuteAsync();
-        return inserted.Id;
+        return (await _g.Events.Insert(ev, cal).ExecuteAsync()).Id!;
     }
 }

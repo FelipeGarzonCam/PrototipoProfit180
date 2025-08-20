@@ -1,19 +1,21 @@
+Ôªøusing Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.AspNetCore.Authorization;
 using Prototipo180.Services;
 using System.ComponentModel.DataAnnotations;
 
 namespace Prototipo180.Pages;
 
-[Authorize] // Requiere autenticaciÛn
+[Authorize]
 public class CalendarModel : PageModel
 {
-    private readonly ICalendarService _calendarService;
+    private readonly ICalendarService _calendar;
+    private readonly ILogger<CalendarModel> _log;
 
-    public CalendarModel(ICalendarService calendarService)
+    public CalendarModel(ICalendarService calendar, ILogger<CalendarModel> log)
     {
-        _calendarService = calendarService;
+        _calendar = calendar;
+        _log = log;
     }
 
     [BindProperty] public int SelectedTrainer { get; set; }
@@ -23,46 +25,59 @@ public class CalendarModel : PageModel
 
     public string? StatusMessage { get; set; }
 
-    public void OnGet()
-    {
-        // P·gina se carga vacÌa, la selecciÛn se hace por JavaScript
-    }
+    // GET /Calendar
+    public void OnGet() => _log.LogInformation("P√°gina Calendar cargada");
 
+    // GET /Calendar?handler=CheckAuth
+    public JsonResult OnGetCheckAuth() =>
+        new(new { isAuthenticated = User.Identity?.IsAuthenticated ?? false });
+
+
+
+    // GET /Calendar?handler=Events&trainerId=1
     public async Task<IActionResult> OnGetEventsAsync(int trainerId)
     {
+
         try
         {
-            var events = await _calendarService.GetUpcomingEventsAsync(User, trainerId);
-            var eventItems = events.Select(e => new
+            var items = await _calendar.GetUpcomingEventsAsync(User, trainerId);
+
+            var json = items.Select(e => new
             {
-                title = e.Summary,
-                start = e.Start.DateTime ?? DateTime.Parse(e.Start.Date),
-                end = e.End.DateTime ?? DateTime.Parse(e.End.Date)
+                title = e.Summary ?? "Sin t√≠tulo",
+                start = e.Start?.DateTime?.ToString("yyyy-MM-ddTHH:mm:ss") ?? e.Start?.Date,
+                end = e.End?.DateTime?.ToString("yyyy-MM-ddTHH:mm:ss") ?? e.End?.Date,
+                isBusy = !(e.Summary?.Contains("Disponible", StringComparison.OrdinalIgnoreCase) ?? false)
             });
-            return new JsonResult(eventItems);
+
+            return new JsonResult(json);
         }
         catch (Exception ex)
         {
-            return BadRequest(new { message = ex.Message });
+            _log.LogError(ex, "‚ùå Error al obtener eventos");
+            return BadRequest(new { error = ex.Message });
         }
     }
 
+    // POST /Calendar
     public async Task<IActionResult> OnPostAsync()
     {
         if (!ModelState.IsValid)
         {
+            StatusMessage = "Completa los campos requeridos.";
             return Page();
         }
 
         try
         {
-            var eventId = await _calendarService.CreateAppointmentAsync(
-                User, SelectedTrainer, AppointmentDateTime, Phone, Specialty);
+            var id = await _calendar.CreateAppointmentAsync(
+                     User, SelectedTrainer, AppointmentDateTime, Phone, Specialty);
 
-            StatusMessage = $"°Cita confirmada! ID de reserva: {eventId}";
+            StatusMessage = $"¬°Cita confirmada! ID: {id}";
         }
         catch (Exception ex)
         {
+            _log.LogError(ex, "‚ùå Error al crear cita");
             StatusMessage = $"Error: {ex.Message}";
         }
 

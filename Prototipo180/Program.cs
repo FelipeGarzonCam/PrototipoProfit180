@@ -1,5 +1,3 @@
-using Google.Apis.Auth.AspNetCore3;
-using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Prototipo180.Data;
@@ -8,70 +6,40 @@ using Prototipo180.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// ??????????????????????????????????????
-// 1. Cadenas de conexión y configuración
-// ??????????????????????????????????????
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
-var googleCfg = builder.Configuration.GetSection("GoogleCalendar");
+// 1) DB + Identity (igual que antes)
+var connection = builder.Configuration.GetConnectionString("DefaultConnection");
+builder.Services.AddDbContext<ApplicationDbContext>(o => o.UseSqlServer(connection));
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
+       .AddEntityFrameworkStores<ApplicationDbContext>()
+       .AddDefaultTokenProviders();
 
-// ??????????????????????????????????????
-// 2. Servicios de la aplicación
-// ??????????????????????????????????????
+// 2) RazorPages y sesión simple (para tu logout, nada de Google OAuth)
 builder.Services.AddRazorPages();
-
-// EF Core + SQL Server
-builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseSqlServer(connectionString));
-
-// Identity
-builder.Services.AddIdentity<ApplicationUser, IdentityRole>(opt =>
+builder.Services.AddDistributedMemoryCache();
+builder.Services.AddSession(o =>
 {
-    opt.Password.RequiredLength = 6;
-    opt.Password.RequireNonAlphanumeric = false;
-    opt.Password.RequireDigit = false;
-    opt.Password.RequireUppercase = false;
-})
-.AddEntityFrameworkStores<ApplicationDbContext>()
-.AddDefaultTokenProviders();
-
-// Autenticación / Google OAuth + Calendar
-builder.Services.AddAuthentication(o =>
-{
-    o.DefaultScheme = CookieAuthenticationDefaults.AuthenticationScheme;
-    o.DefaultChallengeScheme = GoogleOpenIdConnectDefaults.AuthenticationScheme;
-})
-.AddCookie()
-.AddGoogleOpenIdConnect(o =>
-{
-    o.ClientId = googleCfg["ClientId"];
-    o.ClientSecret = googleCfg["ClientSecret"];
-    // Acceso de lectura + escritura al calendario
-    o.Scope.Add(Google.Apis.Calendar.v3.CalendarService.Scope.Calendar);
-    o.SaveTokens = true;
+    o.IdleTimeout = TimeSpan.FromMinutes(30);
+    o.Cookie.HttpOnly = true;
+    o.Cookie.IsEssential = true;
 });
 
-// DI para nuestro servicio de calendario
-builder.Services.AddScoped<ICalendarService, CalendarService>();
+// 3) **SIN** AddGoogle, **SIN** OpenIdConnect
+builder.Services.AddAuthentication()
+                .AddCookie();          // sólo cookies locales
 
-// ??????????????????????????????????????
-// 3. Canal de ejecución
-// ??????????????????????????????????????
+// 4) DI del servicio de calendario (usa Service Account)
+builder.Services.AddScoped<ICalendarService, CalendarService>();
+builder.Services.AddRazorPages();
+// registro de tu servicio de Google Calendar
+builder.Services.AddSingleton<CalendarServiceProxy>();
+
 var app = builder.Build();
 
-if (!app.Environment.IsDevelopment())
-{
-    app.UseExceptionHandler("/Error");
-    app.UseHsts();
-}
-
+app.UseSession();
 app.UseHttpsRedirection();
 app.UseStaticFiles();
-
 app.UseRouting();
-
 app.UseAuthentication();
 app.UseAuthorization();
-
 app.MapRazorPages();
-
 app.Run();
