@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Computer\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj": {}
+    "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Computer\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj": {
+    "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
+        "projectUniqueName": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
         "projectName": "Prototipo180",
-        "projectPath": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
-        "packagesPath": "C:\\Users\\Computer\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\obj\\",
+        "projectPath": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
+        "packagesPath": "C:\\Users\\Felip\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tomás\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\Computer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Felip\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -22,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -40,12 +43,21 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.200"
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Google.Apis.Auth.AspNetCore3": {
+              "target": "Package",
+              "version": "[1.70.0, )"
+            },
+            "Google.Apis.Calendar.v3": {
+              "target": "Package",
+              "version": "[1.69.0.3746, )"
+            },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
               "version": "[8.0.8, )"
@@ -90,7 +102,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

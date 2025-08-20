@@ -1,0 +1,106 @@
+﻿@page
+@model CalendarModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+    ViewData["Title"] = "Reservar Cita";
+}
+
+<style>
+    /* Estilos para que coincida con tu diseño */
+    .booking-container {
+        max-width: 500px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background-color: rgba(0, 0, 0, 0.7); /* Fondo oscuro semi-transparente */
+        border-radius: 8px;
+        color: #fff;
+    }
+
+    .booking-container .form-label {
+        color: #ccc;
+    }
+
+    .booking-container .form-control,
+    .booking-container .form-select {
+        background-color: rgba(255, 255, 255, 0.1);
+        border: 1px solid #555;
+        color: #fff;
+    }
+
+    .booking-container .form-control::placeholder {
+        color: #999;
+    }
+
+    .booking-container .form-control:focus,
+    .booking-container .form-select:focus {
+        background-color: rgba(255, 255, 255, 0.2);
+        color: #fff;
+        border-color: #00e676; /* Color de acento verde */
+        box-shadow: none;
+    }
+
+    .booking-container .btn-primary {
+        background-color: #00e676;
+        border-color: #00e676;
+        font-weight: bold;
+    }
+
+    .trainer-selection .form-check {
+        margin-bottom: 0.5rem;
+    }
+</style>
+
+<div class="booking-container">
+    <h3 class="text-center mb-4">Agenda tu cita</h3>
+
+    <form method="post">
+
+        <!-- Selección de Entrenador -->
+        <div class="mb-4 trainer-selection">
+            <label class="form-label">Selecciona tu entrenador:</label>
+            @foreach (var trainer in Model.Trainers)
+            {
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" asp-for="SelectedTrainer" value="@trainer.Id" id="trainer-@trainer.Id" />
+                    <label class="form-check-label" for="trainer-@trainer.Id">
+                        @trainer.Name <small class="text-muted">(@trainer.Specialty)</small>
+                    </label>
+                </div>
+            }
+        </div>
+
+        <!-- Fecha y Hora -->
+        <div class="mb-3">
+            <label asp-for="AppointmentDateTime" class="form-label">Fecha y Hora</label>
+            <input asp-for="AppointmentDateTime" type="datetime-local" class="form-control" required />
+        </div>
+
+        <!-- Teléfono -->
+        <div class="mb-3">
+            <label asp-for="Phone" class="form-label">Teléfono de Contacto</label>
+            <input asp-for="Phone" class="form-control" placeholder="Ej: 3001234567" required />
+        </div>
+
+        <!-- Especialidad -->
+        <div class="mb-3">
+            <label asp-for="Specialty" class="form-label">Especialidad</label>
+            <select asp-for="Specialty" class="form-select" required>
+                <option value="PersonalTraining">Entrenamiento Personalizado</option>
+                <option value="NutritionPlan">Plan Nutricional</option>
+                <option value="SportsPsychology">Psicología Deportiva</option>
+            </select>
+        </div>
+
+        <!-- Botón de Reserva -->
+        <button type="submit" class="btn btn-primary w-100 mt-3">Reservar Cita</button>
+
+        <!-- Mensaje de Estado -->
+        @if (!string.IsNullOrEmpty(Model.StatusMessage))
+        {
+            <div class="alert alert-info mt-4 text-center">
+                @Model.StatusMessage
+            </div>
+        }
+    </form>
+</div>
