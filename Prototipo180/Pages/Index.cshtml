@@ -328,9 +328,12 @@
     <div class="container">
         <h2>¿Listo para transformar tu vida?</h2>
         <p>Agenda tu primera sesión gratuita.</p>
-        <a class="btn btn-ghost" href="#contacto">Agendar sesión gratuita</a>
+        <form method="post" asp-page-handler="ReservarCita">
+            <button type="submit" class="btn btn-ghost">Agendar sesión gratuita</button>
+        </form>
     </div>
 </section>
+
 
 <section id="contacto" class="contact reveal">
     <div class="container">

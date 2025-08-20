@@ -7,100 +7,465 @@
 }
 
 <style>
-    /* Estilos para que coincida con tu diseño */
     .booking-container {
-        max-width: 500px;
+        max-width: 1400px;
         margin: 2rem auto;
         padding: 2rem;
-        background-color: rgba(0, 0, 0, 0.7); /* Fondo oscuro semi-transparente */
+        background-color: rgba(0, 0, 0, 0.8);
         border-radius: 8px;
         color: #fff;
+        min-height: 85vh;
     }
 
-    .booking-container .form-label {
+    /* Servicios en horizontal */
+    .services-row {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        flex-wrap: wrap;
+    }
+
+    .service-option {
+        cursor: pointer;
+        padding: 1rem;
+        border: 2px solid #444;
+        border-radius: 6px;
+        transition: all 0.3s;
+        flex: 1;
+        min-width: 250px;
+        text-align: center;
+    }
+
+        .service-option:hover {
+            border-color: #00e676;
+        }
+
+        .service-option.selected {
+            border-color: #00e676;
+            background-color: rgba(0, 230, 118, 0.2);
+        }
+
+    /* Layout principal: entrenadores a la izquierda, calendario a la derecha */
+    .main-content {
+        display: flex;
+        gap: 2rem;
+        min-height: 600px;
+    }
+
+    /* Columna de entrenadores */
+    .trainers-column {
+        width: 350px;
+        flex-shrink: 0;
+    }
+
+    .trainers-section {
+        padding: 1.5rem;
+        border: 1px solid #444;
+        border-radius: 6px;
+        background-color: rgba(0, 0, 0, 0.3);
+    }
+
+    .trainer-card {
+        cursor: pointer;
+        transition: all 0.3s;
+        margin-bottom: 1rem;
+        padding: 1rem;
+        border: 2px solid #444;
+        border-radius: 6px;
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+
+        .trainer-card:hover {
+            border-color: #00e676;
+            transform: translateX(5px);
+        }
+
+        .trainer-card.selected {
+            border-color: #00e676;
+            background-color: rgba(0, 230, 118, 0.2);
+        }
+
+    .trainer-photo {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border: 3px solid #444;
+        transition: border-color 0.3s;
+    }
+
+    .trainer-card.selected .trainer-photo {
+        border-color: #00e676;
+    }
+
+    .trainer-name {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #fff;
+        margin-bottom: 0.25rem;
+    }
+
+    .trainer-specialty {
+        font-size: 0.85rem;
+        line-height: 1.3;
         color: #ccc;
     }
 
-    .booking-container .form-control,
-    .booking-container .form-select {
+    .trainer-services {
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: #00e676;
+    }
+
+    /* Columna del calendario */
+    .calendar-column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .calendar-section {
+        padding: 1.5rem;
+        border: 1px solid #444;
+        border-radius: 6px;
+        background-color: rgba(0, 0, 0, 0.3);
+        flex: 1;
+    }
+
+    .calendar-container {
+        min-height: 500px;
+        background-color: white;
+        color: black;
+        border-radius: 6px;
+        padding: 1rem;
+    }
+
+    .booking-form-section {
+        padding: 1.5rem;
+        border: 1px solid #444;
+        border-radius: 6px;
+        background-color: rgba(0, 0, 0, 0.3);
+    }
+
+    .form-control, .form-select {
         background-color: rgba(255, 255, 255, 0.1);
         border: 1px solid #555;
         color: #fff;
     }
 
-    .booking-container .form-control::placeholder {
-        color: #999;
+        .form-control:focus, .form-select:focus {
+            background-color: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            border-color: #00e676;
+            box-shadow: none;
+        }
+
+    /* Ocultar secciones inicialmente */
+    .trainers-column, .calendar-column {
+        display: none;
     }
 
-    .booking-container .form-control:focus,
-    .booking-container .form-select:focus {
-        background-color: rgba(255, 255, 255, 0.2);
-        color: #fff;
-        border-color: #00e676; /* Color de acento verde */
-        box-shadow: none;
+    /* Responsive */
+    @@media (max-width: 1200px) {
+        .main-content
+
+    {
+        flex-direction: column;
     }
 
-    .booking-container .btn-primary {
-        background-color: #00e676;
-        border-color: #00e676;
-        font-weight: bold;
+    .trainers-column {
+        width: 100%;
     }
 
-    .trainer-selection .form-check {
-        margin-bottom: 0.5rem;
+    .trainers-section {
+        max-height: 300px;
+        overflow-y: auto;
+    }
+
+    }
+
+    @@media (max-width: 768px) {
+        .services-row
+
+    {
+        flex-direction: column;
+    }
+
+    .service-option {
+        min-width: unset;
+    }
+
     }
 </style>
 
 <div class="booking-container">
-    <h3 class="text-center mb-4">Agenda tu cita</h3>
+    <h3 class="text-center mb-4">Agenda tu Cita</h3>
 
-    <form method="post">
+    <!-- Servicios en horizontal -->
+    <div class="services-row">
+        <div class="service-option" data-service="PersonalTraining">
+            <h6>🏋️ Entrenamiento Personalizado</h6>
+            <p class="mb-0 text-muted">Planes de ejercicio adaptados a tus objetivos</p>
+        </div>
 
-        <!-- Selección de Entrenador -->
-        <div class="mb-4 trainer-selection">
-            <label class="form-label">Selecciona tu entrenador:</label>
-            @foreach (var trainer in Model.Trainers)
-            {
-                <div class="form-check">
-                    <input class="form-check-input" type="radio" asp-for="SelectedTrainer" value="@trainer.Id" id="trainer-@trainer.Id" />
-                    <label class="form-check-label" for="trainer-@trainer.Id">
-                        @trainer.Name <small class="text-muted">(@trainer.Specialty)</small>
-                    </label>
+        <div class="service-option" data-service="NutritionPlan">
+            <h6>🥗 Plan Nutricional</h6>
+            <p class="mb-0 text-muted">Alimentación balanceada y personalizada</p>
+        </div>
+
+        <div class="service-option" data-service="SportsPsychology">
+            <h6>🧠 Psicología Deportiva</h6>
+            <p class="mb-0 text-muted">Fortalecimiento mental y motivacional</p>
+        </div>
+    </div>
+
+    <!-- Contenido principal: Entrenadores + Calendario -->
+    <div class="main-content">
+        <!-- Columna de entrenadores (izquierda) -->
+        <div class="trainers-column">
+            <div class="trainers-section">
+                <h5 class="mb-3">Selecciona tu entrenador:</h5>
+                <div id="trainer-list">
+                    <!-- Los entrenadores se cargarán dinámicamente aquí -->
                 </div>
-            }
-        </div>
-
-        <!-- Fecha y Hora -->
-        <div class="mb-3">
-            <label asp-for="AppointmentDateTime" class="form-label">Fecha y Hora</label>
-            <input asp-for="AppointmentDateTime" type="datetime-local" class="form-control" required />
-        </div>
-
-        <!-- Teléfono -->
-        <div class="mb-3">
-            <label asp-for="Phone" class="form-label">Teléfono de Contacto</label>
-            <input asp-for="Phone" class="form-control" placeholder="Ej: 3001234567" required />
-        </div>
-
-        <!-- Especialidad -->
-        <div class="mb-3">
-            <label asp-for="Specialty" class="form-label">Especialidad</label>
-            <select asp-for="Specialty" class="form-select" required>
-                <option value="PersonalTraining">Entrenamiento Personalizado</option>
-                <option value="NutritionPlan">Plan Nutricional</option>
-                <option value="SportsPsychology">Psicología Deportiva</option>
-            </select>
-        </div>
-
-        <!-- Botón de Reserva -->
-        <button type="submit" class="btn btn-primary w-100 mt-3">Reservar Cita</button>
-
-        <!-- Mensaje de Estado -->
-        @if (!string.IsNullOrEmpty(Model.StatusMessage))
-        {
-            <div class="alert alert-info mt-4 text-center">
-                @Model.StatusMessage
             </div>
-        }
-    </form>
+        </div>
+
+        <!-- Columna del calendario (derecha) -->
+        <div class="calendar-column">
+            <!-- Calendario -->
+            <div class="calendar-section">
+                <h5 class="mb-3">Selecciona fecha y hora:</h5>
+                <div id="calendar" class="calendar-container">
+                    <!-- FullCalendar se renderizará aquí -->
+                </div>
+            </div>
+
+            <!-- Formulario de reserva -->
+            <div class="booking-form-section">
+                <form method="post" id="booking-form">
+                    <input type="hidden" asp-for="SelectedTrainer" />
+                    <input type="hidden" asp-for="Specialty" />
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="AppointmentDateTime" class="form-label">Fecha y Hora Seleccionada</label>
+                            <input asp-for="AppointmentDateTime" type="datetime-local" class="form-control" readonly />
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Phone" class="form-label">Teléfono</label>
+                            <input asp-for="Phone" class="form-control" placeholder="3001234567" required />
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">Confirmar Cita</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.StatusMessage))
+    {
+        <div class="alert alert-info mt-4">@Model.StatusMessage</div>
+    }
 </div>
+
+@section Scripts {
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.js"></script>
+    <script>
+        let selectedService = '';
+        let selectedTrainer = '';
+        let calendar = null;
+
+        // Datos de entrenadores con las imágenes correctas
+        const trainersByService = {
+            'PersonalTraining': [
+                {
+                    id: 1,
+                    name: 'Sebastián Castaño Merchan',
+                    specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional',
+                    services: 'Entrenamiento - Psicología',
+                    image: 'SebastianMINI.webp'
+                },
+                {
+                    id: 2,
+                    name: 'Manuel Ricardo Martinez',
+                    specialty: 'Entrenador deportivo',
+                    services: 'Entrenamiento',
+                    image: 'ManuelMINI.webp'
+                },
+                {
+                    id: 3,
+                    name: 'Diego Andres Muriel',
+                    specialty: 'Entrenador deportivo, Preparador físico-deportivo',
+                    services: 'Entrenamiento - Nutrición - Psicología',
+                    image: 'DiegoMINI.webp'
+                },
+                {
+                    id: 4,
+                    name: 'Juan Pablo Cardenas',
+                    specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional',
+                    services: 'Entrenamiento - Nutrición - Psicología',
+                    image: 'JuanMINI.webp'
+                }
+            ],
+            'NutritionPlan': [
+                {
+                    id: 3,
+                    name: 'Diego Andres Muriel',
+                    specialty: 'Nutricionista en fitness',
+                    services: 'Entrenamiento - Nutrición - Psicología',
+                    image: 'DiegoMINI.webp'
+                },
+                {
+                    id: 4,
+                    name: 'Juan Pablo Cardenas',
+                    specialty: 'Nutricionista',
+                    services: 'Entrenamiento - Nutrición - Psicología',
+                    image: 'JuanMINI.webp'
+                }
+            ],
+            'SportsPsychology': [
+                {
+                    id: 1,
+                    name: 'Sebastián Castaño Merchan',
+                    specialty: 'Psicólogo deportivo, Psicólogo',
+                    services: 'Entrenamiento - Psicología',
+                    image: 'SebastianMINI.webp'
+                },
+                {
+                    id: 3,
+                    name: 'Diego Andres Muriel',
+                    specialty: 'Psicólogo deportivo, Psicólogo',
+                    services: 'Entrenamiento - Nutrición - Psicología',
+                    image: 'DiegoMINI.webp'
+                },
+                {
+                    id: 4,
+                    name: 'Juan Pablo Cardenas',
+                    specialty: 'Psicólogo deportivo, Psicólogo',
+                    services: 'Entrenamiento - Nutrición - Psicología',
+                    image: 'JuanMINI.webp'
+                }
+            ]
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.service-option').forEach(option => {
+                option.addEventListener('click', function() {
+                    // Remover selección anterior
+                    document.querySelectorAll('.service-option').forEach(opt => opt.classList.remove('selected'));
+
+                    // Seleccionar actual
+                    this.classList.add('selected');
+                    selectedService = this.dataset.service;
+
+                    // Mostrar entrenadores para este servicio
+                    showTrainersForService(selectedService);
+
+                    // Mostrar columna de entrenadores
+                    document.querySelector('.trainers-column').style.display = 'block';
+
+                    // Ocultar calendario hasta seleccionar entrenador
+                    document.querySelector('.calendar-column').style.display = 'none';
+                });
+            });
+        });
+
+        function showTrainersForService(service) {
+            const trainers = trainersByService[service] || [];
+            const trainerList = document.getElementById('trainer-list');
+
+            trainerList.innerHTML = trainers.map(trainer => `
+                <div class="trainer-card" data-trainer-id="${trainer.id}">
+                    <div class="row align-items-center">
+                        <div class="col-3">
+                            <img src="/images/trainers/${trainer.image}"
+                                 alt="${trainer.name}"
+                                 class="trainer-photo img-fluid rounded-circle"
+                                 onerror="this.src='/images/trainers/default-trainer.jpg'" />
+                        </div>
+                        <div class="col-9">
+                            <div class="trainer-name">${trainer.name}</div>
+                            <div class="trainer-specialty">${trainer.specialty}</div>
+                            <div class="trainer-services mt-1">Servicios: ${trainer.services}</div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Event listeners para las tarjetas
+            document.querySelectorAll('.trainer-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    document.querySelectorAll('.trainer-card').forEach(c => c.classList.remove('selected'));
+                    this.classList.add('selected');
+                    selectedTrainer = this.dataset.trainerId;
+
+                    document.querySelector('input[name="SelectedTrainer"]').value = selectedTrainer;
+                    document.querySelector('input[name="Specialty"]').value = selectedService;
+
+                    showCalendarForTrainer(selectedTrainer);
+                    document.querySelector('.calendar-column').style.display = 'flex';
+                });
+            });
+        }
+
+        function showCalendarForTrainer(trainerId) {
+            const calendarEl = document.getElementById('calendar');
+
+            if (calendar) {
+                calendar.destroy();
+            }
+
+            calendar = new FullCalendar.Calendar(calendarEl, {
+                initialView: 'dayGridMonth',
+                locale: 'es',
+                height: 400,
+                headerToolbar: {
+                    left: 'prev,next today',
+                    center: 'title',
+                    right: 'dayGridMonth,timeGridWeek'
+                },
+                events: function(fetchInfo, successCallback, failureCallback) {
+                    const sampleEvents = [
+                        {
+                            title: 'Disponible 09:00-10:00',
+                            start: '2025-08-21T09:00:00',
+                            end: '2025-08-21T10:00:00',
+                            backgroundColor: '#28a745',
+                            borderColor: '#28a745'
+                        },
+                        {
+                            title: 'Disponible 15:00-16:00',
+                            start: '2025-08-21T15:00:00',
+                            end: '2025-08-21T16:00:00',
+                            backgroundColor: '#28a745',
+                            borderColor: '#28a745'
+                        },
+                        {
+                            title: 'Ocupado',
+                            start: '2025-08-22T10:00:00',
+                            end: '2025-08-22T11:00:00',
+                            backgroundColor: '#dc3545',
+                            borderColor: '#dc3545'
+                        }
+                    ];
+                    successCallback(sampleEvents);
+                },
+                eventClick: function(info) {
+                    if (info.event.backgroundColor === '#28a745') {
+                        const datetime = info.event.startStr;
+                        document.querySelector('input[name="AppointmentDateTime"]').value = datetime.substring(0, 16);
+                        alert(`Horario seleccionado: ${info.event.start.toLocaleString()}`);
+                    } else {
+                        alert('Este horario no está disponible');
+                    }
+                }
+            });
+
+            calendar.render();
+        }
+    </script>
+}
