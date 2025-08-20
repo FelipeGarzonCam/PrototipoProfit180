@@ -1,30 +1,63 @@
-using Microsoft.EntityFrameworkCore;
+using Google.Apis.Auth.AspNetCore3;
+using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
 using Prototipo180.Data;
 using Prototipo180.Models;
+using Prototipo180.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// ??????????????????????????????????????
+// 1. Cadenas de conexión y configuración
+// ??????????????????????????????????????
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+var googleCfg = builder.Configuration.GetSection("GoogleCalendar");
+
+// ??????????????????????????????????????
+// 2. Servicios de la aplicación
+// ??????????????????????????????????????
 builder.Services.AddRazorPages();
 
-// Entity Framework with SQL Server (using EF6 approach adapted to .NET 8)
+// EF Core + SQL Server
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+    options.UseSqlServer(connectionString));
 
-// Identity services
-builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options => {
-    options.Password.RequiredLength = 6;
-    options.Password.RequireNonAlphanumeric = false;
-    options.Password.RequireDigit = false;
-    options.Password.RequireUppercase = false;
+// Identity
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>(opt =>
+{
+    opt.Password.RequiredLength = 6;
+    opt.Password.RequireNonAlphanumeric = false;
+    opt.Password.RequireDigit = false;
+    opt.Password.RequireUppercase = false;
 })
 .AddEntityFrameworkStores<ApplicationDbContext>()
 .AddDefaultTokenProviders();
 
+// Autenticación / Google OAuth + Calendar
+builder.Services.AddAuthentication(o =>
+{
+    o.DefaultScheme = CookieAuthenticationDefaults.AuthenticationScheme;
+    o.DefaultChallengeScheme = GoogleOpenIdConnectDefaults.AuthenticationScheme;
+})
+.AddCookie()
+.AddGoogleOpenIdConnect(o =>
+{
+    o.ClientId = googleCfg["ClientId"];
+    o.ClientSecret = googleCfg["ClientSecret"];
+    // Acceso de lectura + escritura al calendario
+    o.Scope.Add(Google.Apis.Calendar.v3.CalendarService.Scope.Calendar);
+    o.SaveTokens = true;
+});
+
+// DI para nuestro servicio de calendario
+builder.Services.AddScoped<ICalendarService, CalendarService>();
+
+// ??????????????????????????????????????
+// 3. Canal de ejecución
+// ??????????????????????????????????????
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Error");
@@ -35,6 +68,7 @@ app.UseHttpsRedirection();
 app.UseStaticFiles();
 
 app.UseRouting();
+
 app.UseAuthentication();
 app.UseAuthorization();
 

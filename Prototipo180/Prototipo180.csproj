@@ -8,6 +8,8 @@
         <Compile Remove="Pages\\Shared\\Error.cshtml.cs" />
     </ItemGroup>
     <ItemGroup>
+        <PackageReference Include="Google.Apis.Auth.AspNetCore3" Version="1.70.0" />
+        <PackageReference Include="Google.Apis.Calendar.v3" Version="1.69.0.3746" />
         <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.8" />
         <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.8" />
         <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.8">
