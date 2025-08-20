@@ -50,10 +50,6 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
-            "Google.Apis.Auth.AspNetCore3": {
-              "target": "Package",
-              "version": "[1.70.0, )"
-            },
             "Google.Apis.Calendar.v3": {
               "target": "Package",
               "version": "[1.69.0.3746, )"

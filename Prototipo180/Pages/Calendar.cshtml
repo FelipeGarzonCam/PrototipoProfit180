@@ -7,14 +7,22 @@
 }
 
 <style>
+    /* Arreglar superposición del header */
+    body {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+    }
+
     .booking-container {
         max-width: 1400px;
-        margin: 2rem auto;
-        padding: 2rem;
+        margin: 7rem auto;
+        padding: 1.5rem;
         background-color: rgba(0, 0, 0, 0.8);
         border-radius: 8px;
         color: #fff;
-        min-height: 85vh;
+        min-height: 80vh;
+        position: relative;
+        z-index: 1;
     }
 
     /* Servicios en horizontal */
@@ -56,6 +64,7 @@
     .trainers-column {
         width: 350px;
         flex-shrink: 0;
+        display: none;
     }
 
     .trainers-section {
@@ -119,7 +128,7 @@
     /* Columna del calendario */
     .calendar-column {
         flex: 1;
-        display: flex;
+        display: none;
         flex-direction: column;
         gap: 1.5rem;
     }
@@ -138,6 +147,8 @@
         color: black;
         border-radius: 6px;
         padding: 1rem;
+        display: block !important;
+        visibility: visible !important;
     }
 
     .booking-form-section {
@@ -160,39 +171,169 @@
             box-shadow: none;
         }
 
-    /* Ocultar secciones inicialmente */
-    .trainers-column, .calendar-column {
-        display: none;
+    /* Estilos para el grid de horarios */
+    .schedule-grid {
+        background: white;
+        border-radius: 8px;
+        padding: 20px;
+        min-height: 400px;
+    }
+
+    .schedule-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #f0f0f0;
+    }
+
+    .schedule-nav {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .nav-btn {
+        background: #00e676;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background 0.3s;
+    }
+
+        .nav-btn:hover {
+            background: #00a651;
+        }
+
+    .current-week {
+        font-size: 18px;
+        font-weight: 600;
+        color: #333;
+        margin: 0 15px;
+    }
+
+    .loading-message {
+        text-align: center;
+        color: #666;
+        font-style: italic;
+        padding: 40px;
+    }
+
+    .week-grid {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .day-column {
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        overflow: hidden;
+        background: #fafafa;
+    }
+
+    .day-header {
+        background: #f5f5f5;
+        padding: 10px;
+        text-align: center;
+        font-weight: 600;
+        color: #333;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+        .day-header.today {
+            background: #e8f5e8;
+            color: #00e676;
+        }
+
+    .day-slots {
+        padding: 5px;
+    }
+
+    .time-slot {
+        margin: 5px 0;
+        padding: 8px 10px;
+        border-radius: 5px;
+        text-align: center;
+        transition: all 0.3s;
+        cursor: pointer;
+        font-size: 12px;
+        border: 1px solid transparent;
+    }
+
+        .time-slot.available {
+            background: #d4edda;
+            color: #155724;
+            border-color: #28a745;
+        }
+
+            .time-slot.available:hover {
+                background: #28a745;
+                color: white;
+                transform: translateY(-1px);
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+
+            .time-slot.available.selected {
+                background: #00e676;
+                color: white;
+                border-color: #00e676;
+                box-shadow: 0 0 0 2px rgba(0, 230, 118, 0.3);
+            }
+
+        .time-slot.busy {
+            background: #f8d7da;
+            color: #721c24;
+            border-color: #dc3545;
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+
+    .slot-time {
+        font-weight: 600;
+        font-size: 11px;
+    }
+
+    .slot-title {
+        font-size: 10px;
+        margin-top: 2px;
+        opacity: 0.8;
+    }
+
+    .empty-day {
+        padding: 20px;
+        text-align: center;
+        color: #999;
+        font-size: 12px;
+        font-style: italic;
     }
 
     /* Responsive */
     @@media (max-width: 1200px) {
-        .main-content
+        .week-grid
 
     {
-        flex-direction: column;
-    }
-
-    .trainers-column {
-        width: 100%;
-    }
-
-    .trainers-section {
-        max-height: 300px;
-        overflow-y: auto;
+        grid-template-columns: repeat(4, 1fr);
     }
 
     }
 
     @@media (max-width: 768px) {
-        .services-row
+        .week-grid
 
     {
-        flex-direction: column;
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .service-option {
-        min-width: unset;
+    .schedule-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
     }
 
     }
@@ -236,9 +377,7 @@
             <!-- Calendario -->
             <div class="calendar-section">
                 <h5 class="mb-3">Selecciona fecha y hora:</h5>
-                <div id="calendar" class="calendar-container">
-                    <!-- FullCalendar se renderizará aquí -->
-                </div>
+                <div id="calendar" class="calendar-container"></div>
             </div>
 
             <!-- Formulario de reserva -->
@@ -272,103 +411,58 @@
 </div>
 
 @section Scripts {
-    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css" rel="stylesheet" />
-    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.js"></script>
     <script>
         let selectedService = '';
         let selectedTrainer = '';
-        let calendar = null;
+        let currentWeekStart = new Date();
+        let trainerEvents = {};
 
-        // Datos de entrenadores con las imágenes correctas
         const trainersByService = {
             'PersonalTraining': [
-                {
-                    id: 1,
-                    name: 'Sebastián Castaño Merchan',
-                    specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional',
-                    services: 'Entrenamiento - Psicología',
-                    image: 'SebastianMINI.webp'
-                },
-                {
-                    id: 2,
-                    name: 'Manuel Ricardo Martinez',
-                    specialty: 'Entrenador deportivo',
-                    services: 'Entrenamiento',
-                    image: 'ManuelMINI.webp'
-                },
-                {
-                    id: 3,
-                    name: 'Diego Andres Muriel',
-                    specialty: 'Entrenador deportivo, Preparador físico-deportivo',
-                    services: 'Entrenamiento - Nutrición - Psicología',
-                    image: 'DiegoMINI.webp'
-                },
-                {
-                    id: 4,
-                    name: 'Juan Pablo Cardenas',
-                    specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional',
-                    services: 'Entrenamiento - Nutrición - Psicología',
-                    image: 'JuanMINI.webp'
-                }
+                { id: 1, name: 'Sebastián Castaño Merchan', specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional', services: 'Entrenamiento - Psicología', image: 'SebastianMINI.webp' },
+                { id: 2, name: 'Manuel Ricardo Martinez', specialty: 'Entrenador deportivo', services: 'Entrenamiento', image: 'ManuelMINI.webp' },
+                { id: 3, name: 'Diego Andres Muriel', specialty: 'Entrenador deportivo, Preparador físico-deportivo', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp' },
+                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp' }
             ],
             'NutritionPlan': [
-                {
-                    id: 3,
-                    name: 'Diego Andres Muriel',
-                    specialty: 'Nutricionista en fitness',
-                    services: 'Entrenamiento - Nutrición - Psicología',
-                    image: 'DiegoMINI.webp'
-                },
-                {
-                    id: 4,
-                    name: 'Juan Pablo Cardenas',
-                    specialty: 'Nutricionista',
-                    services: 'Entrenamiento - Nutrición - Psicología',
-                    image: 'JuanMINI.webp'
-                }
+                { id: 3, name: 'Diego Andres Muriel', specialty: 'Nutricionista en fitness', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp' },
+                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Nutricionista', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp' }
             ],
             'SportsPsychology': [
-                {
-                    id: 1,
-                    name: 'Sebastián Castaño Merchan',
-                    specialty: 'Psicólogo deportivo, Psicólogo',
-                    services: 'Entrenamiento - Psicología',
-                    image: 'SebastianMINI.webp'
-                },
-                {
-                    id: 3,
-                    name: 'Diego Andres Muriel',
-                    specialty: 'Psicólogo deportivo, Psicólogo',
-                    services: 'Entrenamiento - Nutrición - Psicología',
-                    image: 'DiegoMINI.webp'
-                },
-                {
-                    id: 4,
-                    name: 'Juan Pablo Cardenas',
-                    specialty: 'Psicólogo deportivo, Psicólogo',
-                    services: 'Entrenamiento - Nutrición - Psicología',
-                    image: 'JuanMINI.webp'
-                }
+                { id: 1, name: 'Sebastián Castaño Merchan', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Psicología', image: 'SebastianMINI.webp' },
+                { id: 3, name: 'Diego Andres Muriel', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp' },
+                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp' }
             ]
         };
 
+        // Generar slots fijos de 2 horas (8 AM - 6 PM)
+        const timeSlots = [
+            { start: 8, end: 10, label: "08:00-10:00" },
+            { start: 10, end: 12, label: "10:00-12:00" },
+            { start: 12, end: 14, label: "12:00-14:00" },
+            { start: 14, end: 16, label: "14:00-16:00" },
+            { start: 16, end: 18, label: "16:00-18:00" }
+        ];
+
+        // Inicializar semana actual
+        function setToStartOfWeek(date) {
+            const result = new Date(date);
+            result.setDate(result.getDate() - result.getDay());
+            result.setHours(0, 0, 0, 0);
+            return result;
+        }
+
         document.addEventListener('DOMContentLoaded', function() {
+            currentWeekStart = setToStartOfWeek(new Date());
+
             document.querySelectorAll('.service-option').forEach(option => {
                 option.addEventListener('click', function() {
-                    // Remover selección anterior
                     document.querySelectorAll('.service-option').forEach(opt => opt.classList.remove('selected'));
-
-                    // Seleccionar actual
                     this.classList.add('selected');
                     selectedService = this.dataset.service;
 
-                    // Mostrar entrenadores para este servicio
                     showTrainersForService(selectedService);
-
-                    // Mostrar columna de entrenadores
                     document.querySelector('.trainers-column').style.display = 'block';
-
-                    // Ocultar calendario hasta seleccionar entrenador
                     document.querySelector('.calendar-column').style.display = 'none';
                 });
             });
@@ -382,10 +476,8 @@
                 <div class="trainer-card" data-trainer-id="${trainer.id}">
                     <div class="row align-items-center">
                         <div class="col-3">
-                            <img src="/images/trainers/${trainer.image}"
-                                 alt="${trainer.name}"
-                                 class="trainer-photo img-fluid rounded-circle"
-                                 onerror="this.src='/images/trainers/default-trainer.jpg'" />
+                            <img src="/images/trainers/${trainer.image}" alt="${trainer.name}" class="trainer-photo img-fluid rounded-circle"
+                                 onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMzAiIGZpbGw9IiM2NjYiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDJDMTMuMSAyIDE0IDIuOSAxNCA0UzEzLjEgNiAxMiA2UzEwIDUuMSAxMCA0UzEwLjkgMiAxMiAyWk0yMSAyVjIwQzIxIDIxLjEgMjAuMSAyMiAxOSAyMkg1QzMuOSAyMiAzIDIxLjEgMyAyMFYyQzMgMC45IDMuOSAwIDUgMEgxOUMyMC4xIDAgMjEgMC45IDIxIDJaTTEyIDhDMTQuNzYgOCAxNyAxMC4yNSAxNyAxMy4xM1YxOEg3VjEzLjEzQzcgMTAuMjUgOS4yNCA4IDEyIDhaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4KPC9zdmc+'" />
                         </div>
                         <div class="col-9">
                             <div class="trainer-name">${trainer.name}</div>
@@ -396,7 +488,6 @@
                 </div>
             `).join('');
 
-            // Event listeners para las tarjetas
             document.querySelectorAll('.trainer-card').forEach(card => {
                 card.addEventListener('click', function() {
                     document.querySelectorAll('.trainer-card').forEach(c => c.classList.remove('selected'));
@@ -406,66 +497,195 @@
                     document.querySelector('input[name="SelectedTrainer"]').value = selectedTrainer;
                     document.querySelector('input[name="Specialty"]').value = selectedService;
 
-                    showCalendarForTrainer(selectedTrainer);
+                    checkAuthenticationAndLoadCalendar(selectedTrainer);
                     document.querySelector('.calendar-column').style.display = 'flex';
                 });
             });
         }
 
-        function showCalendarForTrainer(trainerId) {
+        function checkAuthenticationAndLoadCalendar(trainerId) {
+            fetch('/Calendar?handler=CheckAuth')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.isAuthenticated) {
+                        console.log('Usuario autenticado, cargando calendario...');
+                        loadScheduleGrid(trainerId);
+                    } else {
+                        console.log('Usuario no autenticado, redirigiendo a login...');
+                        window.location.href = '/Identity/Account/Login?returnUrl=' + encodeURIComponent(window.location.pathname);
+                    }
+                })
+                .catch(error => {
+                    console.error('Error verificando autenticación:', error);
+                    alert('Error de conexión. Intenta de nuevo.');
+                });
+        }
+
+        function loadScheduleGrid(trainerId) {
             const calendarEl = document.getElementById('calendar');
 
-            if (calendar) {
-                calendar.destroy();
+            // Mostrar loading
+            calendarEl.innerHTML = `
+                <div class="schedule-grid">
+                    <div class="loading-message">
+                        <p>Cargando disponibilidad...</p>
+                    </div>
+                </div>
+            `;
+
+            // Cargar eventos del Google Calendar
+            fetch(`/Calendar?handler=Events&trainerId=${trainerId}`)
+                .then(response => response.json())
+                .then(events => {
+                    console.log('Eventos recibidos de Google Calendar:', events);
+                    trainerEvents[trainerId] = events;
+                    renderScheduleGrid(trainerId);
+                })
+                .catch(error => {
+                    console.error('Error cargando eventos de Google Calendar:', error);
+
+                    // Si falla Google Calendar, usar array vacío (todos disponibles)
+                    trainerEvents[trainerId] = [];
+                    renderScheduleGrid(trainerId);
+                });
+        }
+
+        function renderScheduleGrid(trainerId) {
+            const calendarEl = document.getElementById('calendar');
+            const existingEvents = trainerEvents[trainerId] || [];
+
+            const weekEnd = new Date(currentWeekStart);
+            weekEnd.setDate(weekEnd.getDate() + 6);
+
+            const weekHeader = `${formatDateShort(currentWeekStart)} - ${formatDateShort(weekEnd)}`;
+
+            const dayNames = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+            const today = new Date();
+
+            let gridHTML = `
+                <div class="schedule-grid">
+                    <div class="schedule-header">
+                        <div class="schedule-nav">
+                            <button class="nav-btn" onclick="previousWeek(${trainerId})">‹ Anterior</button>
+                            <button class="nav-btn" onclick="nextWeek(${trainerId})">Siguiente ›</button>
+                            <button class="nav-btn" onclick="goToCurrentWeek(${trainerId})">Hoy</button>
+                        </div>
+                        <div class="current-week">${weekHeader}</div>
+                        <div class="legend">
+                            <small style="color: #28a745;">● Disponible</small> |
+                            <small style="color: #dc3545;">● Ocupado</small>
+                        </div>
+                    </div>
+                    <div class="week-grid">
+            `;
+
+            // Generar columna para cada día de la semana
+            for (let i = 0; i < 7; i++) {
+                const currentDay = new Date(currentWeekStart);
+                currentDay.setDate(currentDay.getDate() + i);
+
+                const isToday = currentDay.toDateString() === today.toDateString();
+
+                gridHTML += `
+                    <div class="day-column">
+                        <div class="day-header ${isToday ? 'today' : ''}">
+                            ${dayNames[i]}<br>
+                            <small>${currentDay.getDate()}/${currentDay.getMonth() + 1}</small>
+                        </div>
+                        <div class="day-slots">
+                `;
+
+                // Generar todos los slots de 2 horas para este día
+                timeSlots.forEach(slot => {
+                    const slotStart = new Date(currentDay);
+                    slotStart.setHours(slot.start, 0, 0, 0);
+
+                    const slotEnd = new Date(currentDay);
+                    slotEnd.setHours(slot.end, 0, 0, 0);
+
+                    // Verificar si este slot está ocupado por algún evento existente
+                    const isOccupied = isSlotOccupied(slotStart, slotEnd, existingEvents);
+
+                    const slotDatetime = slotStart.toISOString().substring(0, 16);
+
+                    gridHTML += `
+                        <div class="time-slot ${isOccupied ? 'busy' : 'available'}"
+                             data-datetime="${slotDatetime}"
+                             ${!isOccupied ? 'onclick="selectTimeSlot(this)"' : ''}>
+                            <div class="slot-time">${slot.label}</div>
+                            <div class="slot-title">${isOccupied ? 'Ocupado' : 'Disponible'}</div>
+                        </div>
+                    `;
+                });
+
+                gridHTML += `
+                        </div>
+                    </div>
+                `;
             }
 
-            calendar = new FullCalendar.Calendar(calendarEl, {
-                initialView: 'dayGridMonth',
-                locale: 'es',
-                height: 400,
-                headerToolbar: {
-                    left: 'prev,next today',
-                    center: 'title',
-                    right: 'dayGridMonth,timeGridWeek'
-                },
-                events: function(fetchInfo, successCallback, failureCallback) {
-                    const sampleEvents = [
-                        {
-                            title: 'Disponible 09:00-10:00',
-                            start: '2025-08-21T09:00:00',
-                            end: '2025-08-21T10:00:00',
-                            backgroundColor: '#28a745',
-                            borderColor: '#28a745'
-                        },
-                        {
-                            title: 'Disponible 15:00-16:00',
-                            start: '2025-08-21T15:00:00',
-                            end: '2025-08-21T16:00:00',
-                            backgroundColor: '#28a745',
-                            borderColor: '#28a745'
-                        },
-                        {
-                            title: 'Ocupado',
-                            start: '2025-08-22T10:00:00',
-                            end: '2025-08-22T11:00:00',
-                            backgroundColor: '#dc3545',
-                            borderColor: '#dc3545'
-                        }
-                    ];
-                    successCallback(sampleEvents);
-                },
-                eventClick: function(info) {
-                    if (info.event.backgroundColor === '#28a745') {
-                        const datetime = info.event.startStr;
-                        document.querySelector('input[name="AppointmentDateTime"]').value = datetime.substring(0, 16);
-                        alert(`Horario seleccionado: ${info.event.start.toLocaleString()}`);
-                    } else {
-                        alert('Este horario no está disponible');
-                    }
-                }
-            });
+            gridHTML += `
+                    </div>
+                </div>
+            `;
 
-            calendar.render();
+            calendarEl.innerHTML = gridHTML;
+        }
+
+        // Verificar si un slot de tiempo está ocupado por eventos existentes
+        function isSlotOccupied(slotStart, slotEnd, existingEvents) {
+            return existingEvents.some(event => {
+                const eventStart = new Date(event.start);
+                const eventEnd = new Date(event.end);
+
+                // Verificar si hay solapamiento entre el slot y el evento
+                return (slotStart < eventEnd && slotEnd > eventStart);
+            });
+        }
+
+        function selectTimeSlot(element) {
+            // Remover selección anterior
+            document.querySelectorAll('.time-slot.selected').forEach(slot =>
+                slot.classList.remove('selected'));
+
+            // Seleccionar nueva hora
+            element.classList.add('selected');
+
+            const datetime = element.dataset.datetime;
+            document.querySelector('input[name="AppointmentDateTime"]').value = datetime;
+
+            const date = new Date(datetime);
+            const timeStr = date.toLocaleTimeString('es-ES', {
+                hour: '2-digit',
+                minute: '2-digit',
+                hour12: false
+            });
+            const dateStr = date.toLocaleDateString('es-ES');
+
+            alert(`Horario seleccionado: ${dateStr} de ${timeStr} a ${date.getHours() + 2}:${date.getMinutes().toString().padStart(2, '0')}`);
+        }
+
+        function previousWeek(trainerId) {
+            currentWeekStart.setDate(currentWeekStart.getDate() - 7);
+            renderScheduleGrid(trainerId);
+        }
+
+        function nextWeek(trainerId) {
+            currentWeekStart.setDate(currentWeekStart.getDate() + 7);
+            renderScheduleGrid(trainerId);
+        }
+
+        function goToCurrentWeek(trainerId) {
+            currentWeekStart = setToStartOfWeek(new Date());
+            renderScheduleGrid(trainerId);
+        }
+
+        function formatDateShort(date) {
+            return date.toLocaleDateString('es-ES', {
+                day: '2-digit',
+                month: '2-digit'
+            });
         }
     </script>
 }
+

@@ -2249,7 +2249,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 14:51:31 GMT"
+          "Value": "Wed, 20 Aug 2025 22:12:02 GMT"
         }
       ],
       "EndpointProperties": [
@@ -2294,7 +2294,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 14:51:31 GMT"
+          "Value": "Wed, 20 Aug 2025 22:12:02 GMT"
         }
       ],
       "EndpointProperties": [
@@ -2551,88 +2551,6 @@
       ]
     },
     {
-      "Route": "images/DiegoMINI.glrl4s9c2w.jpg",
-      "AssetFile": "images/DiegoMINI.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "24583"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 16:02:19 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "glrl4s9c2w"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8="
-        },
-        {
-          "Name": "label",
-          "Value": "images/DiegoMINI.jpg"
-        }
-      ]
-    },
-    {
-      "Route": "images/DiegoMINI.jpg",
-      "AssetFile": "images/DiegoMINI.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "24583"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 16:02:19 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-DH17IMvf5G/CwsO1RH00mOBpsAgotjO2qaWOOoP4nu8="
-        }
-      ]
-    },
-    {
       "Route": "images/Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.fxk6r40fv3.webp",
       "AssetFile": "images/Imagen de WhatsApp 2025-08-17 a las 22.45.42_731aeb74-Photoroom.webp",
       "Selectors": [],
@@ -2715,215 +2633,6 @@
       ]
     },
     {
-      "Route": "images/JuanMINI.jpg",
-      "AssetFile": "images/JuanMINI.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "33144"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 16:03:38 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M="
-        }
-      ]
-    },
-    {
-      "Route": "images/JuanMINI.qwnc6xdlhh.jpg",
-      "AssetFile": "images/JuanMINI.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "33144"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 16:03:38 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "qwnc6xdlhh"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-Cv5Vy94JVzEN14nHNrubnfX0Bb36ek4TT8qGq3b/k1M="
-        },
-        {
-          "Name": "label",
-          "Value": "images/JuanMINI.jpg"
-        }
-      ]
-    },
-    {
-      "Route": "images/ManuelMINI.2vqz8ik8ug.jpg",
-      "AssetFile": "images/ManuelMINI.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "32373"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 16:01:03 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "2vqz8ik8ug"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM="
-        },
-        {
-          "Name": "label",
-          "Value": "images/ManuelMINI.jpg"
-        }
-      ]
-    },
-    {
-      "Route": "images/ManuelMINI.jpg",
-      "AssetFile": "images/ManuelMINI.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "32373"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 16:01:03 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-vkKTfaAmzENGHxJjElic2GrfTB8E7AYeAO/L0XFEYEM="
-        }
-      ]
-    },
-    {
-      "Route": "images/SebastianMINI.bmtybbnw4s.png",
-      "AssetFile": "images/SebastianMINI.png",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "193173"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/png"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 15:58:38 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "bmtybbnw4s"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU="
-        },
-        {
-          "Name": "label",
-          "Value": "images/SebastianMINI.png"
-        }
-      ]
-    },
-    {
       "Route": "images/SebastianMINI.jpg",
       "AssetFile": "images/SebastianMINI.jpg",
       "Selectors": [],
@@ -3002,43 +2711,6 @@
         {
           "Name": "label",
           "Value": "images/SebastianMINI.jpg"
-        }
-      ]
-    },
-    {
-      "Route": "images/SebastianMINI.png",
-      "AssetFile": "images/SebastianMINI.png",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "193173"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/png"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 20 Aug 2025 15:58:38 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-jc6xk/Ak8KiW/6B2XasZ94Vmq/VbgWIl+es1tileRuU="
         }
       ]
     },
