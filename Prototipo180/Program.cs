@@ -33,6 +33,9 @@ builder.Services.AddRazorPages();
 // registro de tu servicio de Google Calendar
 builder.Services.AddSingleton<CalendarServiceProxy>();
 
+// Agregar HttpClientFactory para WhatsApp
+builder.Services.AddHttpClient();
+
 var app = builder.Build();
 
 app.UseSession();

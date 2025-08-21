@@ -3,6 +3,8 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Prototipo180.Services;
 using System.ComponentModel.DataAnnotations;
+using System.Text;
+using System.Text.Json;
 
 namespace Prototipo180.Pages;
 
@@ -11,11 +13,16 @@ public class CalendarModel : PageModel
 {
     private readonly ICalendarService _calendar;
     private readonly ILogger<CalendarModel> _log;
+    private readonly IConfiguration _config;
+    private readonly IHttpClientFactory _httpClientFactory;
 
-    public CalendarModel(ICalendarService calendar, ILogger<CalendarModel> log)
+    public CalendarModel(ICalendarService calendar, ILogger<CalendarModel> log,
+                        IConfiguration config, IHttpClientFactory httpClientFactory)
     {
         _calendar = calendar;
         _log = log;
+        _config = config;
+        _httpClientFactory = httpClientFactory;
     }
 
     [BindProperty] public int SelectedTrainer { get; set; }
@@ -32,12 +39,9 @@ public class CalendarModel : PageModel
     public JsonResult OnGetCheckAuth() =>
         new(new { isAuthenticated = User.Identity?.IsAuthenticated ?? false });
 
-
-
     // GET /Calendar?handler=Events&trainerId=1
     public async Task<IActionResult> OnGetEventsAsync(int trainerId)
     {
-
         try
         {
             var items = await _calendar.GetUpcomingEventsAsync(User, trainerId);
@@ -59,7 +63,7 @@ public class CalendarModel : PageModel
         }
     }
 
-    // POST /Calendar
+    // POST /Calendar - CORREGIDO: Fecha y WhatsApp mejorado
     public async Task<IActionResult> OnPostAsync()
     {
         if (!ModelState.IsValid)
@@ -70,10 +74,24 @@ public class CalendarModel : PageModel
 
         try
         {
+            // CORREGIDO: Manejar la fecha correctamente sin conversión de zona horaria
+            // El cliente ya envía la hora local correcta
+            var appointmentTime = DateTime.SpecifyKind(AppointmentDateTime, DateTimeKind.Local);
+
             var id = await _calendar.CreateAppointmentAsync(
-                     User, SelectedTrainer, AppointmentDateTime, Phone, Specialty);
+                     User, SelectedTrainer, appointmentTime, Phone, Specialty);
 
             StatusMessage = $"¡Cita confirmada! ID: {id}";
+
+            // AGREGADO: Para mostrar modal con datos para WhatsApp
+            TempData["ShowModal"] = "true";
+            TempData["AppointmentData"] = JsonSerializer.Serialize(new
+            {
+                TrainerName = GetTrainerName(SelectedTrainer),
+                ServiceName = Specialty,
+                AppointmentDate = appointmentTime.ToString("dddd, dd 'de' MMMM 'de' yyyy 'a las' HH:mm", new System.Globalization.CultureInfo("es-ES")),
+                TrainerPhone = GetTrainerPhone(SelectedTrainer)
+            });
         }
         catch (Exception ex)
         {
@@ -82,5 +100,30 @@ public class CalendarModel : PageModel
         }
 
         return Page();
+    }
+
+    // AGREGADO: Métodos helper para obtener información del entrenador
+    private string GetTrainerName(int trainerId)
+    {
+        var trainerNames = new Dictionary<int, string>
+        {
+            { 1, "Sebastián Castaño Merchan" },
+            { 2, "Manuel Ricardo Martinez" },
+            { 3, "Diego Andres Muriel" },
+            { 4, "Juan Pablo Cardenas" }
+        };
+        return trainerNames.GetValueOrDefault(trainerId, "Entrenador");
+    }
+
+    private string GetTrainerPhone(int trainerId)
+    {
+        var trainerPhones = new Dictionary<int, string>
+        {
+            { 1, "3232118915" },
+            { 2, "3001234568" },
+            { 3, "3001234569" },
+            { 4, "3001234570" }
+        };
+        return trainerPhones.GetValueOrDefault(trainerId, "3000000000");
     }
 }
