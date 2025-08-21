@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Prototipo180")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3e49f416e2e6033a8dbd44da7e43411bf6f345d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7cda3215051d87e43b6810fb52e09d99d95f7c16")]
 [assembly: System.Reflection.AssemblyProductAttribute("Prototipo180")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Prototipo180")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

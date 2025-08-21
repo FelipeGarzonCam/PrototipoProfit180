@@ -107,10 +107,10 @@ public class CalendarModel : PageModel
     {
         var trainerNames = new Dictionary<int, string>
         {
-            { 1, "Sebastián Castaño Merchan" },
-            { 2, "Manuel Ricardo Martinez" },
-            { 3, "Diego Andres Muriel" },
-            { 4, "Juan Pablo Cardenas" }
+            { 1, "Sebastián" },
+            { 2, "Manuel" },
+            { 3, "Diego" },
+            { 4, "Juan Pablo" }
         };
         return trainerNames.GetValueOrDefault(trainerId, "Entrenador");
     }
