@@ -45,7 +45,7 @@
                 {
                     <span class="user-greeting" style="color:#71e40d !important">Hola, @(User.Claims.FirstOrDefault(c => c.Type == System.Security.Claims.ClaimTypes.GivenName)?.Value ?? User.Identity.Name.Split('@')[0])</span>
                     <a asp-page="/Calendar" class="btn" style="background-color:#71e40d !important">Reservar Cita</a>
-                    <form asp-page="/Account/Logout" method="post" style="display: inline;">
+                    <form asp-page="/Logout" method="post" style="display: inline;">
                         <button type="submit" class="btn" style="background-color:#fff">Cerrar Sesión</button>
                     </form>
                 }

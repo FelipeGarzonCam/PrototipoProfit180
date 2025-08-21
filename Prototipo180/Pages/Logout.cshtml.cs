@@ -16,7 +16,20 @@ namespace Prototipo180.Pages
             _logger = logger;
         }
 
+        // Mantén el método GET si lo necesitas
         public async Task<IActionResult> OnGetAsync(string returnUrl = "/")
+        {
+            return await PerformLogout(returnUrl);
+        }
+
+        // AGREGAR: Método POST para manejar el formulario
+        public async Task<IActionResult> OnPostAsync(string returnUrl = "/")
+        {
+            return await PerformLogout(returnUrl);
+        }
+
+        // Método privado que maneja la lógica del logout
+        private async Task<IActionResult> PerformLogout(string returnUrl)
         {
             _logger.LogInformation("Iniciando logout...");
 
@@ -37,8 +50,9 @@ namespace Prototipo180.Pages
 
             _logger.LogInformation("Logout completado. Cookies y sesión limpiadas.");
 
-            // Redirige al inicio o login
+            // Redirige al inicio
             return LocalRedirect(returnUrl);
         }
     }
+
 }
