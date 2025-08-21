@@ -12,12 +12,12 @@
     <div class="hero-content container">
         <!-- Logo superior -->
         <div class="hero-top">
-            <img src="~/images/logo-mark.webp" alt="Profit 180 marca" class="logo-mark">
+            <img src="~/images/logoprofitblanco.webp" alt="Profit 180 marca" class="logo-mark">
         </div>
 
         <!-- Título principal -->
         <h1 class="hero-title">Transforma tu vida <span class="degree">180<span class="degree-symbol">°</span></span></h1>
-        <p class="lead">Planes integrales de entrenamiento, nutrición y psicología — elegante, directo y efectivo.</p>
+        <p class="lead">Planes integrales de entrenamiento, nutrición y psicología elegante, directo y efectivo.</p>
 
         <!-- Video principal -->
         <div class="hero-media">
@@ -39,14 +39,10 @@
 
 <!-- ===================== INTRO ===================== -->
 <section class="intro-section reveal" id="intro">
-    <div class="intro-content">
-        <h2>Nuestra Misión</h2>
-        <h2>.</h2>
-        <p>Integramos nutrición, psicología y educación física con un enfoque basado en evidencia para generar cambios sostenibles. Diseño elegante, metodología rigurosa.</p>
-    </div>
-
-    <div class="intro-visual">
-        <img src="~/images/logoprofitblanco.webp" alt="Marca Profit 180" class="intro-visual-img">
+    <div class="container">
+        <div class="intro-visual">
+            <img src="~/images/logoprofitblanco.webp" alt="Marca Profit 180" class="intro-visual-img">
+        </div>
     </div>
 </section>
 
@@ -142,6 +138,7 @@
 
             <!-- Servicio 3: Psicología -->
             <div class="service-card">
+
                 <div class="service-content">
                     <h2>Psicología Deportiva</h2>
                     <p class="service-description">Fortalecimiento mental para maximizar tu rendimiento</p>
@@ -191,7 +188,6 @@
         </div>
     </div>
 </section>
-
 <!-- ===================== EQUIPO ===================== -->
 <section id="equipo" class="trainers reveal">
     <div class="container">
@@ -200,100 +196,162 @@
 
             <!-- Entrenador 1 -->
             <div class="trainer-card reveal-sm" onclick="abrirPopup('popup-sebastian')">
-                <div class="trainer-img"><img src="~/images/sebastianfoto.webp" alt="Sebastián"></div>
+                <div class="trainer-img">
+                    <img src="images/sebastianfoto.webp" alt="Sebastián" style="width: 278px !important; height: 390px !important;">
+                </div>
                 <div class="trainer-info">
                     <h3>Sebastián Castaño Merchan</h3>
-                    <div class="specialization">Entrenador Personal, Deportivo y Funcional</div>
-                    <p class="bio-short">Actividad Fisica para la salud y Psicologia deportiva</p>
+                    <div class="specialization">
+                        <div class="sports-tags">
+                            <span>Entrenador Personal</span>
+                            <span>Entrenador Deportivo</span>
+                            <span>Entrenador Funcional</span>
+                            <span>Psicologo</span>
+                            <span>Psicologo Deportivo</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-
             <!-- Entrenador 2 -->
             <div class="trainer-card reveal-sm" onclick="abrirPopup('popup-ricardo')">
-                <div class="trainer-img"><img src="~/images/ricardofoto.webp" alt="Manuel"></div>
+                <div class="trainer-img">
+                    <img src="images/ricardofoto.webp" alt="Manuel" style="width: 278px !important; height: 370px !important;">
+                </div>
                 <div class="trainer-info">
                     <h3>Manuel Ricardo Martinez</h3>
-                    <div class="specialization">Entrenador Deportivo</div>
-                    <p class="bio-short">Direccion técnica formativa y Futbol</p>
+                    <div class="specialization">
+                        <div class="sports-tags">
+                            <span>Entrenador Deportivo</span>
+                            <span>Fullness</span>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Psicólogo -->
+
+            <!-- Entrenador 3 -->
             <div class="trainer-card reveal-sm" onclick="abrirPopup('popup-diego')">
-                <div class="trainer-img"><img src="~/images/diegofoto.webp" alt="Diego"></div>
+                <div class="trainer-img">
+                    <img src="images/diegofoto.webp" alt="Diego" style="width: 278px !important; height: 350px !important;">
+                </div>
                 <div class="trainer-info">
                     <h3>Diego Andres Muriel</h3>
-                    <div class="specialization">Entrenador deportivo, Preparador fisico y Psicologo</div>
-                    <p class="bio-short">Mentalidad deportiva</p>
+                    <div class="specialization">
+                        <div class="sports-tags">
+                            <span>Entrenador Deportivo</span>
+                            <span>Preparador físico</span>
+                            <span>Psicologo</span>
+                            <span>Psicologo Deportivo</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </div>
+            <!-- Entrenador 4 -->
+            <div class="trainer-card reveal-sm" onclick="abrirPopup('popup-juanpablo')">
+                <div class="trainer-img">
+                    <img src="images/Juanpablofoto.webp" alt="Juan Pablo" class="foto-juanpablo" style="width: 278px !important; height: 340px !important;">
+                </div>
+                <div class="trainer-info">
+                    <h3>Juan Pablo Cardenas</h3>
+                    <div class="specialization">
+                        <div class="sports-tags">
+                            <span>Entrenador Personal</span>
+                            <span>Entrenador Deportivo</span>
+                            <span>Entrenador Funcional</span>
+                            <span>Psicologo Deportivo</span>
+                            <span>Psicologo </span>
+                            <span>Nutricionista</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div> <!-- 🔹 Fin trainers-grid -->
+    </div> <!-- 🔹 Fin container -->
 </section>
 
+
+
+
 <!-- Pop-ups -->
+
 <div class="overlay" id="popup-sebastian">
     <div class="popup">
         <div class="popup-content">
             <!-- Imagen -->
-            <img src="~/images/sebastianfoto.webp" alt="Sebastián">
+            <img src="images/sebastianfoto2.webp" alt="Sebastián">
 
             <!-- Texto -->
             <div class="popup-text">
                 <h2>Sebastián Castaño Merchan</h2>
-                <p>
+                <p><strong>Especialidades</strong></p>
+                <ul>
+                    <div class="sports-tags">
+                        <span>Fútbol</span>
+                        <span>Natación</span>
+                        <span>Acondicionamiento</span>
+                        <span>Fuerza</span>
+                        <span>Hipertrofia</span>
+                        <span>Rendimiento Mental</span>
+                        <span>Psicólogo</span>
+                        <span>Psicólogo Deportivo</span>
+                    </div>
+                </ul>
+                <p style="padding-top: 25px !important">
                     Si lo que buscas es potenciar tu rendimiento físico-deportivo, y tu mente para alcanzar tus metas y objetivos,
                     con Sebastián lo lograras; con más de dos años de experiencia, se especializa en trabajo de acondicionamiento
                     físico, fuerza, fútbol, natación y rendimiento mental. Certificado internacionalmente en ciencias del deporte,
                     recreación y actividad física para la salud, más la entrega, disciplina y pasión que pone Sebastian en cada entrenamiento
                     o intervención contigo, tu vida cambiará.
                 </p>
-
-                <p><strong>Especialidades</strong></p>
-                <ul>
-                    <li>Futbol</li>
-                    <li>Natación</li>
-                    <li>Acondicionamiento</li>
-                    <li>Fuerza</li>
-                    <li>Hipertrofia</li>
-                    <li>Rendimiento Mental</li>
-                </ul>
-
                 <p><strong>Certificaciones</strong></p>
                 <ul>
                     <li>USTA - Congreso internacional de ciencias del deporte, recreación y actividad física</li>
                     <li>SIAF - seminario internacional act física para la salud</li>
                     <li>UNAL / U Libre - Historia de la educacion Fisica</li>
                 </ul>
-
-                <button class="close-btn-pop-up" onclick="cerrarPopup('popup-sebastian')">&times;</button>
+                <div class="social-buttons">
+                    <a href="https://wa.me/573232118915" class="social-btn whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
             </div>
+
+
+            <button class="close-btn-pop-up" onclick="cerrarPopup('popup-sebastian')">&times;</button>
         </div>
     </div>
 </div>
+    </div>
 
 <div class="overlay" id="popup-ricardo">
     <div class="popup">
         <div class="popup-content">
             <!-- Imagen -->
-            <img src="~/images/ricardofoto.webp" alt="Manuel">
+            <img src="images/ricardofoto2.webp" alt="Manuel">
 
             <!-- Texto -->
             <div class="popup-text">
                 <h2>Manuel Ricardo Martinez</h2>
-                <p>
+                <p><strong>Especialidades</strong></p>
+                <ul>
+                    <div class="sports-tags">
+
+                        <span>Fútbol</span>
+                        <span>Direccion tecnica formativa</span>
+                        <span>Futness</span>
+                        
+                    </div>
+                </ul>
+                <p style="padding-top: 25px !important">
                     Con más de 2 años de experiencia, Ricardo es capaz de llevar tu rendimiento en fútbol al máximo nivel, sea que desees aprender
                     o competir en él, sea de forma individual o en equipo, aquí es donde lograras tu meta. Certificado por la liga de fútbol de
                     Bogotá en metodología táctico-cognitiva, y en ciencias del deporte, más la dedicación y la pasión de Ricardo, no te faltara
                     nada para ser un gran deportista y persona.
                 </p>
-
-                <p><strong>Especialidades</strong></p>
-                <ul>
-                    <li>Futbol</li>
-                    <li>Direccion tecnica formativa</li>
-                    <li>Futfitness</li>
-                </ul>
 
                 <p><strong>Certificaciones</strong></p>
                 <ul>
@@ -302,6 +360,12 @@
                     <li>USTA- Congreso internacional de ciencias del deporte, recreación y actividad física</li>
                     <li>SIAF- seminario internacional act física para la salud</li>
                 </ul>
+                <div class="social-buttons">
+                    <a href="https://wa.me/573204441448" class="social-btn whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
 
                 <button class="close-btn-pop-up" onclick="cerrarPopup('popup-ricardo')">&times;</button>
             </div>
@@ -312,12 +376,90 @@
 <div class="overlay" id="popup-diego">
     <div class="popup">
         <div class="popup-content">
-            <img src="~/images/diegofoto.webp" alt="Diego">
+            <!-- Imagen -->
+            <img src="images/diegofoto2.webp" alt="Diego">
+
+            <!-- Texto -->
             <div class="popup-text">
                 <h2>Diego Andres Muriel</h2>
-                <p><strong>Psicólogo Deportivo</strong></p>
-                <p>Enfocado en el desarrollo de la mentalidad deportiva, manejo de la presión y técnicas de concentración para alto rendimiento.</p>
+                <p><strong>Especialidades</strong></p>
+                <ul>
+                    <div class="sports-tags">
+
+                        <span>Voleibol</span>
+                        <span>Baloncesto</span>
+                        <span>Preparación Fisica</span>
+                        <span>Perdida de Grasa</span>
+                        <span>Rendimieno Mental</span>
+                        <span>Psicólogo Deportivo</span>
+                    </div>
+                </ul>
+                <p style="padding-top: 25px !important">
+                    Enfocado en el desarrollo de la mentalidad deportiva, manejo de la presión y técnicas de concentración para alto rendimiento.
+                </p>
+
+                <p><strong>Certificaciones</strong></p>
+                <ul>
+                    <li>IFBB- Preparación física deportes individuales y equipo</li>
+                    <li>Fitformer Pilates</li>
+                    <li>INAF- Nutrición fitness</li>
+                    <li>USTA- Congreso internacional de ciencias del deporte, recreación y actividad física</li>
+                    <li>SIAF- seminario internacional act física para la salud</li>
+                </ul>
+                <div class="social-buttons">
+                    <a href="https://wa.me/qr/NMSVKPUPTEYAL1" class="social-btn whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+
                 <button class="close-btn-pop-up" onclick="cerrarPopup('popup-diego')">&times;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="popup-juanpablo">
+    <div class="popup">
+        <div class="popup-content">
+            <!-- Imagen -->
+            <img src="images/Juanpablofoto.webp" alt="Juan-Pablo">
+
+            <!-- Texto -->
+            <div class="popup-text">
+                <h2>Juan Pablo Cardenas</h2>
+                <p><strong>Especialidades</strong></p>
+                <ul>
+                    <div class="sports-tags">
+
+                        <span>Natación</span>
+                        <span>Act fisica para la salud</span>
+                        <span>Prevención lesiones</span>
+                        <span>Rehabilitación deportiva</span>
+                        <span>Entrenamiento en envejecimiento</span>
+                        <span>Entrenamiento funcional</span>
+                        <span>Bodycombat</span>
+                        <span>Rendimiento mental</span>                      
+
+                    </div>
+                </ul>
+                <p style="padding-top: 25px !important">
+                    Si tu salud física y mental es prioridad, aquí tendrás el mejor servicio posible, Juan Pablo se especializa en actividad física para la salud, ayuda a prevención de lesiones, recuperación posquirúrgica, trabajo totalmente especializado en adulto mayor y procesos formativos en natación. Con más de 3 años de experiencia, Juan Pablo es la mejor opción para una vida sana y con energía, un enfoque variado con entrenamiento en fuerza, funcional y deportivo, junto con un trabajo en rendimiento mental óptimo para estar bien.
+                </p>
+
+                <p><strong>Certificaciones</strong></p>
+                <ul>
+                    <li>Lesmills- Entrenador internacional bodycombat</li>
+                    <li>SENA- Nutrición y alimentación en el desarrollo humano </li>
+                </ul>
+                <div class="social-buttons">
+                    <a href="https://wa.me/573203277972" class="social-btn whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+
+                <button class="close-btn-pop-up" onclick="cerrarPopup('popup-juanpablo')">&times;</button>
             </div>
         </div>
     </div>
@@ -328,12 +470,16 @@
     <div class="container">
         <h2>¿Listo para transformar tu vida?</h2>
         <p>Agenda tu primera sesión gratuita.</p>
-        <form method="post" asp-page-handler="ReservarCita">
-            <button type="submit" class="btn btn-ghost">Agendar sesión gratuita</button>
-        </form>
+        @if (User.Identity.IsAuthenticated)
+        {
+            <a asp-page="/Calendar" class="btn btn-ghost">Agendar sesión gratuita</a>
+        }
+        else
+        {
+            <a asp-page="/Account/Login" class="btn btn-ghost">Iniciar Sesión para Agendar</a>
+        }
     </div>
 </section>
-
 
 <section id="contacto" class="contact reveal">
     <div class="container">
@@ -349,12 +495,7 @@
                 </div>
 
                 <div class="social-buttons">
-                    <a href="https://wa.me/1234567890?text=Hola,%20estoy%20interesado%20en%20sus%20servicios" class="social-btn whatsapp-btn">
-                        <i class="fab fa-whatsapp"></i>
-                        <span>WhatsApp</span>
-                    </a>
-
-                    <a href="https://instagram.com/bienestardeportivo" class="social-btn instagram-btn">
+                    <a href="https://www.instagram.com/pro.fit.180?igsh=MTF0dG9vdG51cTY2aw%3D%3D&utm_source=qr" class="social-btn instagram-btn">
                         <i class="fab fa-instagram"></i>
                         <span>Instagram</span>
                     </a>
@@ -375,35 +516,14 @@
             <!-- Mapa -->
             <div class="contact-map">
                 <div class="map-header">
-                    <i class="fas fa-map-marker-alt icon"></i>
-                    <h3>Nuestra Ubicación</h3>
-                </div>
-
-                <div class="map-wrapper">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d-75.56185558573445!3d6.201505645493878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e468280f9f9d6a5%3A0x3b8d1a9e4a0e5b0d!2sCentro%20Comercial%20San%20Diego!5e0!3m2!1ses!2sco!4v1620000000000!5m2!1ses!2sco"
-                            allowfullscreen="" loading="lazy"></iframe>
-                </div>
-
-                <div class="location-info">
-                    <div class="location-item">
-                        <i class="fas fa-building"></i>
-                        <span>Amsterdam Plaza</span>
-                    </div>
-                    <div class="location-item">
-                        <i class="fas fa-road"></i>
-                        <span>Calle Good Playball Del Este</span>
-                    </div>
-                    <div class="location-item">
-                        <i class="fas fa-clock"></i>
-                        <span>Lun-Vie: 6:00 AM - 10:00 PM</span>
+                    <div class="intro-content">
+                        <h2>Nuestra Misión</h2>
+                        <div align="justify">
+                            <p>Integramos nutrición, psicología y educación física con un enfoque basado en evidencia para generar cambios sostenibles.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </section>
-
-<script>
-    // Script para el año actual en el footer
-    document.getElementById('year').textContent = new Date().getFullYear();
-</script>

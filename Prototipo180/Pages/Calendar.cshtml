@@ -6,8 +6,9 @@
     ViewData["Title"] = "Reservar Cita";
 }
 
-<style>
-    /* Arreglar superposición del header */
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>   
     body {
         padding-top: 0 !important;
         margin-top: 0 !important;
@@ -15,7 +16,7 @@
 
     .booking-container {
         max-width: 1400px;
-        margin: 7rem auto;
+        margin: 4rem auto;
         padding: 1.5rem;
         background-color: rgba(0, 0, 0, 0.8);
         border-radius: 8px;
@@ -25,7 +26,6 @@
         z-index: 1;
     }
 
-    /* Servicios en horizontal */
     .services-row {
         display: flex;
         gap: 1rem;
@@ -53,79 +53,123 @@
             background-color: rgba(0, 230, 118, 0.2);
         }
 
-    /* Layout principal: entrenadores a la izquierda, calendario a la derecha */
     .main-content {
         display: flex;
         gap: 2rem;
         min-height: 600px;
     }
 
-    /* Columna de entrenadores */
-    .trainers-column {
-        width: 350px;
-        flex-shrink: 0;
-        display: none;
-    }
-
-    .trainers-section {
-        padding: 1.5rem;
-        border: 1px solid #444;
-        border-radius: 6px;
-        background-color: rgba(0, 0, 0, 0.3);
-    }
+    /* ================================================= */
+    /* === NUEVOS ESTILOS PARA LAS TARJETAS DE ENTRENADOR === */
+    /* ================================================= */
+    /* === ESTILOS ACTUALIZADOS PARA TARJETAS DE TAMAÑO FIJO === */
 
     .trainer-card {
+        position: relative;
         cursor: pointer;
-        transition: all 0.3s;
+        transition: all 0.3s ease;
         margin-bottom: 1rem;
-        padding: 1rem;
+        border-radius: 12px;
+        background-color: rgba(255, 255, 255, 0.07);
         border: 2px solid #444;
-        border-radius: 6px;
-        background-color: rgba(255, 255, 255, 0.05);
+        overflow: hidden;
+        /* 1. ALTURA MÍNIMA FIJA: Aumentamos a 150px para dar espacio suficiente */
+        max-height: 150px;
+        min-heigh: 150px;
+        height: 150px !important;
+        /* display: flex; */
+        align-items: center;
     }
 
         .trainer-card:hover {
             border-color: #00e676;
-            transform: translateX(5px);
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(0, 230, 118, 0.15);
         }
 
         .trainer-card.selected {
             border-color: #00e676;
             background-color: rgba(0, 230, 118, 0.2);
+            box-shadow: 0 0 0 3px rgba(0, 230, 118, 0.4);
+            transform: scale(1.02);
         }
 
-    .trainer-photo {
-        width: 60px;
-        height: 60px;
-        object-fit: cover;
-        border: 3px solid #444;
-        transition: border-color 0.3s;
-    }
-
-    .trainer-card.selected .trainer-photo {
-        border-color: #00e676;
-    }
-
-    .trainer-name {
-        font-size: 1.1rem;
-        font-weight: 600;
+    /* El contenedor del texto */
+    .trainer-info {
+        position: relative;
+        z-index: 2;
+        padding: 1rem 1.5rem;
         color: #fff;
-        margin-bottom: 0.25rem;
+        width: 100%;
+        /* 2. CENTRADO VERTICAL: Usamos flexbox para alinear el contenido */
+        height: 100%; /* Asegura que el contenedor ocupe toda la altura */
+        display: flex;
+        flex-direction: column;
+        justify-content: center; /* ¡La clave para centrar verticalmente! */
+    }
+
+    /* El resto de los estilos (.trainer-name, .trainer-photo, etc.) permanecen igual */
+    .trainer-name {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-bottom: 0.4rem;
+        color: #ffffff;
     }
 
     .trainer-specialty {
         font-size: 0.85rem;
-        line-height: 1.3;
+        line-height: 1.4;
         color: #ccc;
+        max-width: 75%;
     }
 
     .trainer-services {
-        font-size: 0.75rem;
-        font-weight: 500;
+        font-size: 0.8rem;
+        font-weight: 600;
         color: #00e676;
+        margin-top: 0.75rem;
+        background: rgba(0, 230, 118, 0.15);
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 15px;
     }
 
-    /* Columna del calendario */
+    .trainer-photo {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 60%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        z-index: 0;
+        opacity: 0.4;
+        transition: opacity 0.4s ease;
+    }
+
+    .trainer-card:hover .trainer-photo,
+    .trainer-card.selected .trainer-photo {
+        opacity: 0.7;
+    }
+
+    .trainer-card::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        z-index: 1;
+        background: linear-gradient(to right, rgba(30, 30, 30, 1) 35%, rgba(30, 30, 30, 0) 65% );
+        transition: background 0.4s ease;
+    }
+
+    .trainer-card.selected::after {
+        background: linear-gradient(to right, rgba(0, 230, 118, 0.25) 35%, rgba(0, 230, 118, 0.0) 65% );
+    }
+
+
+ /*Calendario*/
     .calendar-column {
         flex: 1;
         display: none;
@@ -151,6 +195,63 @@
         visibility: visible !important;
     }
 
+    /* RESTAURADO: La tablita de confirmación que te gustaba */
+    .appointment-confirmation {
+        background: rgba(0, 230, 118, 0.1);
+        border: 2px solid #00e676;
+        border-radius: 8px;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+        display: none;
+    }
+
+        .appointment-confirmation.show {
+            display: block;
+            animation: slideIn 0.3s ease-out;
+        }
+
+    @@keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .confirmation-header {
+        color: #00e676;
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+
+    .confirmation-details {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 6px;
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .confirmation-item {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 0.5rem;
+        color: #fff;
+    }
+
+    .confirmation-label {
+        font-weight: 500;
+    }
+
+    .confirmation-value {
+        color: #00e676;
+    }
+
     .booking-form-section {
         padding: 1.5rem;
         border: 1px solid #444;
@@ -171,7 +272,7 @@
             box-shadow: none;
         }
 
-    /* Estilos para el grid de horarios */
+    /* TU CSS DE CALENDARIO ORIGINAL */
     .schedule-grid {
         background: white;
         border-radius: 8px;
@@ -294,6 +395,15 @@
             opacity: 0.7;
         }
 
+        /* AGREGADO: Estilo para slots pasados */
+        .time-slot.past {
+            background: #f8f9fa;
+            color: #6c757d;
+            border-color: #dee2e6;
+            cursor: not-allowed;
+            opacity: 0.5;
+        }
+
     .slot-time {
         font-weight: 600;
         font-size: 11px;
@@ -313,85 +423,100 @@
         font-style: italic;
     }
 
-    /* Responsive */
     @@media (max-width: 1200px) {
-        .week-grid
-
-    {
-        grid-template-columns: repeat(4, 1fr);
-    }
-
+        .week-grid {
+            grid-template-columns: repeat(4, 1fr);
+        }
     }
 
     @@media (max-width: 768px) {
-        .week-grid
+        .week-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
 
-    {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .schedule-header {
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
-    }
-
+        .schedule-header {
+            flex-direction: column;
+            gap: 10px;
+            text-align: center;
+        }
     }
 </style>
+
+<!-- MODAL ACTUALIZADO CON BOTÓN DE WHATSAPP -->
+<div class="modal fade" id="confirmModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content" style="background: linear-gradient(135deg, #00e676, #00c853); color: white; border: none; border-radius: 15px;">
+            <div class="modal-header border-0">
+                <h4 class="modal-title w-100 text-center">🎉 ¡Cita Confirmada!</h4>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+                <p>Tu reserva ha sido creada exitosamente</p>
+                <div class="mt-3">
+                    <button id="whatsappBtn" class="btn btn-light me-2" style="background-color: #25D366; color: white; border: none;">
+                        📱 Contactar Entrenador
+                    </button>
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Perfecto</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
 
 <div class="booking-container">
     <h3 class="text-center mb-4">Agenda tu Cita</h3>
 
-    <!-- Servicios en horizontal -->
+    <!-- TU HTML ORIGINAL EXACTO -->
     <div class="services-row">
-        <div class="service-option" data-service="PersonalTraining">
+        <div class="service-option" data-service="Entrenamiento Personalizado">
             <h6>🏋️ Entrenamiento Personalizado</h6>
-            <p class="mb-0 text-muted">Planes de ejercicio adaptados a tus objetivos</p>
+            <p class="mb-0 text">Planes de ejercicio adaptados a tus objetivos</p>
         </div>
 
-        <div class="service-option" data-service="NutritionPlan">
+        <div class="service-option" data-service="Plan Nutricional">
             <h6>🥗 Plan Nutricional</h6>
-            <p class="mb-0 text-muted">Alimentación balanceada y personalizada</p>
+            <p class="mb-0 text">Alimentación balanceada y personalizada</p>
         </div>
 
-        <div class="service-option" data-service="SportsPsychology">
+        <div class="service-option" data-service="Psicología Deportiva">
             <h6>🧠 Psicología Deportiva</h6>
-            <p class="mb-0 text-muted">Fortalecimiento mental y motivacional</p>
+            <p class="mb-0 text">Fortalecimiento mental y motivacional</p>
         </div>
     </div>
 
-    <!-- Contenido principal: Entrenadores + Calendario -->
     <div class="main-content">
-        <!-- Columna de entrenadores (izquierda) -->
         <div class="trainers-column">
             <div class="trainers-section">
                 <h5 class="mb-3">Selecciona tu entrenador:</h5>
-                <div id="trainer-list">
-                    <!-- Los entrenadores se cargarán dinámicamente aquí -->
-                </div>
+                <div id="trainer-list"></div>
             </div>
         </div>
 
-        <!-- Columna del calendario (derecha) -->
         <div class="calendar-column">
-            <!-- Calendario -->
             <div class="calendar-section">
                 <h5 class="mb-3">Selecciona fecha y hora:</h5>
                 <div id="calendar" class="calendar-container"></div>
             </div>
 
-            <!-- Formulario de reserva -->
+            <!-- RESTAURADO: La tablita de confirmación que te gustaba -->
+            <div id="appointment-confirmation" class="appointment-confirmation">
+                <div class="confirmation-header">
+                    ✅ Confirma tu cita
+                </div>
+                <div class="confirmation-details">
+                    <div id="confirmation-content">
+                        <!-- Se llenará dinámicamente -->
+                    </div>
+                </div>
+            </div>
+
             <div class="booking-form-section">
                 <form method="post" id="booking-form">
                     <input type="hidden" asp-for="SelectedTrainer" />
                     <input type="hidden" asp-for="Specialty" />
+                    <input type="hidden" asp-for="AppointmentDateTime" />
 
-                    <div class="row">
-                        <div class="col-md-6 mb-3">
-                            <label asp-for="AppointmentDateTime" class="form-label">Fecha y Hora Seleccionada</label>
-                            <input asp-for="AppointmentDateTime" type="datetime-local" class="form-control" readonly />
-                        </div>
-
+                    <div class="row">                       
                         <div class="col-md-6 mb-3">
                             <label asp-for="Phone" class="form-label">Teléfono</label>
                             <input asp-for="Phone" class="form-control" placeholder="3001234567" required />
@@ -411,31 +536,35 @@
 </div>
 
 @section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script>
+        // VARIABLES GLOBALES
         let selectedService = '';
         let selectedTrainer = '';
         let currentWeekStart = new Date();
         let trainerEvents = {};
+        let selectedSlotData = null;
+        let appointmentData = {}; // AGREGADO: Para el WhatsApp
 
+        // SERVICIOS EN ESPAÑOL
         const trainersByService = {
-            'PersonalTraining': [
-                { id: 1, name: 'Sebastián Castaño Merchan', specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional', services: 'Entrenamiento - Psicología', image: 'SebastianMINI.webp' },
-                { id: 2, name: 'Manuel Ricardo Martinez', specialty: 'Entrenador deportivo', services: 'Entrenamiento', image: 'ManuelMINI.webp' },
-                { id: 3, name: 'Diego Andres Muriel', specialty: 'Entrenador deportivo, Preparador físico-deportivo', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp' },
-                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Entrenador personal, Entrenador deportivo, Entrenador funcional', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp' }
+            'Entrenamiento Personalizado': [
+                { id: 1, name: 'Sebastián Castaño Merchan', specialty: 'Entrenador deportivo, Entrenador funcional', services: 'Entrenamiento - Psicología', image: 'SebastianMINI.webp', phone: '3001234567' },
+                { id: 2, name: 'Manuel Ricardo Martinez', specialty: 'Entrenador deportivo', services: 'Entrenamiento', image: 'ManuelMINI.webp', phone: '3001234568' },
+                { id: 3, name: 'Diego Andres Muriel', specialty: 'Entrenador deportivo, Preparador físico-deportivo', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp', phone: '3001234569' },
+                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Entrenador deportivo, Entrenador funcional', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp', phone: '3001234570' }
             ],
-            'NutritionPlan': [
-                { id: 3, name: 'Diego Andres Muriel', specialty: 'Nutricionista en fitness', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp' },
-                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Nutricionista', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp' }
+            'Plan Nutricional': [
+                { id: 3, name: 'Diego Andres Muriel', specialty: 'Nutricionista en fitness', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp', phone: '3001234569' },
+                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Nutricionista', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp', phone: '3001234570' }
             ],
-            'SportsPsychology': [
-                { id: 1, name: 'Sebastián Castaño Merchan', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Psicología', image: 'SebastianMINI.webp' },
-                { id: 3, name: 'Diego Andres Muriel', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp' },
-                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp' }
+            'Psicología Deportiva': [
+                { id: 1, name: 'Sebastián Castaño Merchan', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Psicología', image: 'SebastianMINI.webp', phone: '3001234567' },
+                { id: 3, name: 'Diego Andres Muriel', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Nutrición - Psicología', image: 'DiegoMINI.webp', phone: '3001234569' },
+                { id: 4, name: 'Juan Pablo Cardenas', specialty: 'Psicólogo deportivo, Psicólogo', services: 'Entrenamiento - Nutrición - Psicología', image: 'JuanMINI.webp', phone: '3001234570' }
             ]
         };
 
-        // Generar slots fijos de 2 horas (8 AM - 6 PM)
         const timeSlots = [
             { start: 8, end: 10, label: "08:00-10:00" },
             { start: 10, end: 12, label: "10:00-12:00" },
@@ -444,7 +573,6 @@
             { start: 16, end: 18, label: "16:00-18:00" }
         ];
 
-        // Inicializar semana actual
         function setToStartOfWeek(date) {
             const result = new Date(date);
             result.setDate(result.getDate() - result.getDay());
@@ -452,20 +580,39 @@
             return result;
         }
 
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             currentWeekStart = setToStartOfWeek(new Date());
 
-            document.querySelectorAll('.service-option').forEach(option => {
-                option.addEventListener('click', function() {
-                    document.querySelectorAll('.service-option').forEach(opt => opt.classList.remove('selected'));
-                    this.classList.add('selected');
-                    selectedService = this.dataset.service;
-
-                    showTrainersForService(selectedService);
-                    document.querySelector('.trainers-column').style.display = 'block';
-                    document.querySelector('.calendar-column').style.display = 'none';
-                });
+            // AGREGADO: WhatsApp button handler
+            document.getElementById('whatsappBtn').addEventListener('click', function() {
+                if (appointmentData.trainerPhone && appointmentData.clientName && appointmentData.serviceName && appointmentData.appointmentDate) {
+                    const message = `Hola! ${appointmentData.trainerName}, mi nombre es ${appointmentData.clientName} y agende contigo una sesion de ${appointmentData.serviceName} en la fecha ${appointmentData.appointmentDate}`;
+                    const whatsappUrl = `https://wa.me/57${appointmentData.trainerPhone}?text=${encodeURIComponent(message)}`;
+                    window.open(whatsappUrl, '_blank');
+                }
             });
+
+            // AGREGADO: Mostrar modal si la cita se confirmó
+        @if (TempData["ShowModal"] != null)
+        {
+            <text>
+                                var modal = new bootstrap.Modal(document.getElementById('confirmModal'));
+                modal.show();
+            </text>
+        }
+
+                document.querySelectorAll('.service-option').forEach(option => {
+                    option.addEventListener('click', function () {
+                        document.querySelectorAll('.service-option').forEach(opt => opt.classList.remove('selected'));
+                        this.classList.add('selected');
+                        selectedService = this.dataset.service;
+
+                        showTrainersForService(selectedService);
+                        document.querySelector('.trainers-column').style.display = 'block';
+                        document.querySelector('.calendar-column').style.display = 'none';
+                        hideConfirmation();
+                    });
+                });
         });
 
         function showTrainersForService(service) {
@@ -473,32 +620,34 @@
             const trainerList = document.getElementById('trainer-list');
 
             trainerList.innerHTML = trainers.map(trainer => `
-                <div class="trainer-card" data-trainer-id="${trainer.id}">
-                    <div class="row align-items-center">
-                        <div class="col-3">
-                            <img src="/images/trainers/${trainer.image}" alt="${trainer.name}" class="trainer-photo img-fluid rounded-circle"
-                                 onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMzAiIGZpbGw9IiM2NjYiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDJDMTMuMSAyIDE0IDIuOSAxNCA0UzEzLjEgNiAxMiA2UzEwIDUuMSAxMCA0UzEwLjkgMiAxMiAyWk0yMSAyVjIwQzIxIDIxLjEgMjAuMSAyMiAxOSAyMkg1QzMuOSAyMiAzIDIxLjEgMyAyMFYyQzMgMC45IDMuOSAwIDUgMEgxOUMyMC4xIDAgMjEgMC45IDIxIDJaTTEyIDhDMTQuNzYgOCAxNyAxMC4yNSAxNyAxMy4xM1YxOEg3VjEzLjEzQzcgMTAuMjUgOS4yNCA4IDEyIDhaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4KPC9zdmc+'" />
-                        </div>
-                        <div class="col-9">
-                            <div class="trainer-name">${trainer.name}</div>
-                            <div class="trainer-specialty">${trainer.specialty}</div>
-                            <div class="trainer-services mt-1">Servicios: ${trainer.services}</div>
-                        </div>
+                <div class="trainer-card" data-trainer-id="${trainer.id}" data-trainer-name="${trainer.name}" data-trainer-phone="${trainer.phone}">
+                    <img src="/images/trainers/${trainer.image}" alt="${trainer.name}" class="trainer-photo"
+                         onerror="this.style.display='none';" />
+                    <div class="trainer-info">
+                        <div class="trainer-name">${trainer.name}</div>
+                        <div class="trainer-specialty">${trainer.specialty}</div>
+                        <div class="trainer-services">${trainer.services}</div>
                     </div>
                 </div>
             `).join('');
 
             document.querySelectorAll('.trainer-card').forEach(card => {
-                card.addEventListener('click', function() {
+                card.addEventListener('click', function () {
                     document.querySelectorAll('.trainer-card').forEach(c => c.classList.remove('selected'));
                     this.classList.add('selected');
                     selectedTrainer = this.dataset.trainerId;
+
+                    // AGREGADO: Guardar datos para WhatsApp
+                    appointmentData.trainerName = this.dataset.trainerName;
+                    appointmentData.trainerPhone = this.dataset.trainerPhone;
+                    appointmentData.serviceName = selectedService;
 
                     document.querySelector('input[name="SelectedTrainer"]').value = selectedTrainer;
                     document.querySelector('input[name="Specialty"]').value = selectedService;
 
                     checkAuthenticationAndLoadCalendar(selectedTrainer);
                     document.querySelector('.calendar-column').style.display = 'flex';
+                    hideConfirmation();
                 });
             });
         }
@@ -523,17 +672,8 @@
 
         function loadScheduleGrid(trainerId) {
             const calendarEl = document.getElementById('calendar');
+            calendarEl.innerHTML = `<div class="schedule-grid"><div class="loading-message"><p>Cargando disponibilidad...</p></div></div>`;
 
-            // Mostrar loading
-            calendarEl.innerHTML = `
-                <div class="schedule-grid">
-                    <div class="loading-message">
-                        <p>Cargando disponibilidad...</p>
-                    </div>
-                </div>
-            `;
-
-            // Cargar eventos del Google Calendar
             fetch(`/Calendar?handler=Events&trainerId=${trainerId}`)
                 .then(response => response.json())
                 .then(events => {
@@ -543,8 +683,6 @@
                 })
                 .catch(error => {
                     console.error('Error cargando eventos de Google Calendar:', error);
-
-                    // Si falla Google Calendar, usar array vacío (todos disponibles)
                     trainerEvents[trainerId] = [];
                     renderScheduleGrid(trainerId);
                 });
@@ -553,139 +691,220 @@
         function renderScheduleGrid(trainerId) {
             const calendarEl = document.getElementById('calendar');
             const existingEvents = trainerEvents[trainerId] || [];
-
             const weekEnd = new Date(currentWeekStart);
             weekEnd.setDate(weekEnd.getDate() + 6);
-
             const weekHeader = `${formatDateShort(currentWeekStart)} - ${formatDateShort(weekEnd)}`;
-
             const dayNames = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
             const today = new Date();
+            today.setHours(0, 0, 0, 0); // CORREGIDO: Para comparación exacta
 
             let gridHTML = `
-                <div class="schedule-grid">
-                    <div class="schedule-header">
-                        <div class="schedule-nav">
-                            <button class="nav-btn" onclick="previousWeek(${trainerId})">‹ Anterior</button>
-                            <button class="nav-btn" onclick="nextWeek(${trainerId})">Siguiente ›</button>
-                            <button class="nav-btn" onclick="goToCurrentWeek(${trainerId})">Hoy</button>
-                        </div>
-                        <div class="current-week">${weekHeader}</div>
-                        <div class="legend">
-                            <small style="color: #28a745;">● Disponible</small> |
-                            <small style="color: #dc3545;">● Ocupado</small>
-                        </div>
-                    </div>
-                    <div class="week-grid">
-            `;
+                        <div class="schedule-grid">
+                            <div class="schedule-header">
+                                <div class="schedule-nav">
+                                    <button class="nav-btn" onclick="previousWeek(${trainerId})">‹ Anterior</button>
+                                    <button class="nav-btn" onclick="nextWeek(${trainerId})">Siguiente ›</button>
+                                    <button class="nav-btn" onclick="goToCurrentWeek(${trainerId})">Hoy</button>
+                                </div>
+                                <div class="current-week">${weekHeader}</div>
+                                <div class="legend">
+                                    <small style="color: #28a745;">● Disponible</small> |
+                                    <small style="color: #dc3545;">● Ocupado</small>
+                                </div>
+                            </div>
+                            <div class="week-grid">`;
 
-            // Generar columna para cada día de la semana
             for (let i = 0; i < 7; i++) {
                 const currentDay = new Date(currentWeekStart);
                 currentDay.setDate(currentDay.getDate() + i);
-
-                const isToday = currentDay.toDateString() === today.toDateString();
+                const isToday = currentDay.toDateString() === new Date().toDateString();
 
                 gridHTML += `
-                    <div class="day-column">
-                        <div class="day-header ${isToday ? 'today' : ''}">
-                            ${dayNames[i]}<br>
-                            <small>${currentDay.getDate()}/${currentDay.getMonth() + 1}</small>
-                        </div>
-                        <div class="day-slots">
-                `;
+                            <div class="day-column">
+                                <div class="day-header ${isToday ? 'today' : ''}">
+                                    ${dayNames[i]}<br>
+                                    <small>${currentDay.getDate()}/${currentDay.getMonth() + 1}</small>
+                                </div>
+                                <div class="day-slots">`;
 
-                // Generar todos los slots de 2 horas para este día
                 timeSlots.forEach(slot => {
                     const slotStart = new Date(currentDay);
                     slotStart.setHours(slot.start, 0, 0, 0);
-
                     const slotEnd = new Date(currentDay);
                     slotEnd.setHours(slot.end, 0, 0, 0);
-
-                    // Verificar si este slot está ocupado por algún evento existente
+                    
+                    // CORREGIDO: Verificar si la fecha es pasada (incluyendo hoy)
+                    const isPastDate = currentDay <= today;
+                    
                     const isOccupied = isSlotOccupied(slotStart, slotEnd, existingEvents);
-
                     const slotDatetime = slotStart.toISOString().substring(0, 16);
 
+                    let slotClass = '';
+                    let slotTitle = '';
+                    let clickHandler = '';
+
+                    if (isPastDate) {
+                        slotClass = 'past';
+                        slotTitle = 'No disponible';
+                    } else if (isOccupied) {
+                        slotClass = 'busy';
+                        slotTitle = 'Ocupado';
+                    } else {
+                        slotClass = 'available';
+                        slotTitle = 'Disponible';
+                        clickHandler = 'onclick="selectTimeSlot(this)"';
+                    }
+
                     gridHTML += `
-                        <div class="time-slot ${isOccupied ? 'busy' : 'available'}"
-                             data-datetime="${slotDatetime}"
-                             ${!isOccupied ? 'onclick="selectTimeSlot(this)"' : ''}>
-                            <div class="slot-time">${slot.label}</div>
-                            <div class="slot-title">${isOccupied ? 'Ocupado' : 'Disponible'}</div>
-                        </div>
-                    `;
+                                <div class="time-slot ${slotClass}"
+                                     data-datetime="${slotDatetime}"
+                                     data-slot-info='${JSON.stringify({
+                        start: slotStart.toISOString(),
+                        end: slotEnd.toISOString(),
+                        label: slot.label
+                    })}'
+                                     ${clickHandler}>
+                                    <div class="slot-time">${slot.label}</div>
+                                    <div class="slot-title">${slotTitle}</div>
+                                </div>`;
                 });
 
-                gridHTML += `
-                        </div>
-                    </div>
-                `;
+                gridHTML += '</div></div>';
             }
-
-            gridHTML += `
-                    </div>
-                </div>
-            `;
-
+            gridHTML += '</div></div>';
             calendarEl.innerHTML = gridHTML;
         }
 
-        // Verificar si un slot de tiempo está ocupado por eventos existentes
         function isSlotOccupied(slotStart, slotEnd, existingEvents) {
             return existingEvents.some(event => {
                 const eventStart = new Date(event.start);
                 const eventEnd = new Date(event.end);
-
-                // Verificar si hay solapamiento entre el slot y el evento
                 return (slotStart < eventEnd && slotEnd > eventStart);
             });
         }
 
         function selectTimeSlot(element) {
-            // Remover selección anterior
-            document.querySelectorAll('.time-slot.selected').forEach(slot =>
-                slot.classList.remove('selected'));
-
-            // Seleccionar nueva hora
+            document.querySelectorAll('.time-slot.selected').forEach(slot => slot.classList.remove('selected'));
             element.classList.add('selected');
 
-            const datetime = element.dataset.datetime;
-            document.querySelector('input[name="AppointmentDateTime"]').value = datetime;
+            const slotInfo = JSON.parse(element.getAttribute('data-slot-info'));
+            const startDate = new Date(slotInfo.start);
+            const endDate = new Date(slotInfo.end);
 
-            const date = new Date(datetime);
-            const timeStr = date.toLocaleTimeString('es-ES', {
-                hour: '2-digit',
-                minute: '2-digit',
-                hour12: false
+            selectedSlotData = {
+                start: startDate,
+                end: endDate,
+                label: slotInfo.label,
+                trainerName: getTrainerName(selectedTrainer),
+                serviceName: selectedService
+            };
+
+            // CORREGIDO: Formato correcto para el input datetime-local
+            const formatForInput = (date) => {
+                const year = date.getFullYear();
+                const month = String(date.getMonth() + 1).padStart(2, '0');
+                const day = String(date.getDate()).padStart(2, '0');
+                const hours = String(date.getHours()).padStart(2, '0');
+                const minutes = String(date.getMinutes()).padStart(2, '0');
+                return `${year}-${month}-${day}T${hours}:${minutes}`;
+            };
+
+            document.querySelector('input[name="AppointmentDateTime"]').value = formatForInput(startDate);
+
+            // AGREGADO: Para WhatsApp
+            appointmentData.appointmentDate = startDate.toLocaleDateString('es-ES', {
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric'
+            }) + ' a las ' + startDate.toLocaleTimeString('es-ES', { 
+                hour: '2-digit', 
+                minute: '2-digit' 
             });
-            const dateStr = date.toLocaleDateString('es-ES');
 
-            alert(`Horario seleccionado: ${dateStr} de ${timeStr} a ${date.getHours() + 2}:${date.getMinutes().toString().padStart(2, '0')}`);
+            showConfirmation();
+        }
+
+        // RESTAURADO: Función para mostrar la tablita de confirmación
+        function showConfirmation() {
+            if (!selectedSlotData) return;
+
+            const confirmationEl = document.getElementById('appointment-confirmation');
+            const contentEl = document.getElementById('confirmation-content');
+
+            const dateStr = selectedSlotData.start.toLocaleDateString('es-ES', {
+                weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+            });
+            const timeStr = `${selectedSlotData.start.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })} - ${selectedSlotData.end.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })}`;
+
+            contentEl.innerHTML = `
+                        <div class="confirmation-item">
+                            <span class="confirmation-label">📅 Fecha:</span>
+                            <span class="confirmation-value">${dateStr}</span>
+                        </div>
+                        <div class="confirmation-item">
+                            <span class="confirmation-label">⏰ Hora:</span>
+                            <span class="confirmation-value">${timeStr}</span>
+                        </div>
+                        <div class="confirmation-item">
+                            <span class="confirmation-label">👨‍💼 Entrenador:</span>
+                            <span class="confirmation-value">${selectedSlotData.trainerName}</span>
+                        </div>
+                        <div class="confirmation-item">
+                            <span class="confirmation-label">💪 Servicio:</span>
+                            <span class="confirmation-value">${selectedSlotData.serviceName}</span>
+                        </div>
+                        <div class="confirmation-item">
+                            <span class="confirmation-label">⏱️ Duración:</span>
+                            <span class="confirmation-value">2 horas</span>
+                        </div>`;
+
+            confirmationEl.classList.add('show');
+        }
+
+        function hideConfirmation() {
+            document.getElementById('appointment-confirmation').classList.remove('show');
+            selectedSlotData = null;
+        }
+
+        function getTrainerName(trainerId) {
+            for (const service in trainersByService) {
+                const trainer = trainersByService[service].find(t => t.id == trainerId);
+                if (trainer) return trainer.name;
+            }
+            return 'Entrenador';
         }
 
         function previousWeek(trainerId) {
             currentWeekStart.setDate(currentWeekStart.getDate() - 7);
             renderScheduleGrid(trainerId);
+            hideConfirmation();
         }
 
         function nextWeek(trainerId) {
             currentWeekStart.setDate(currentWeekStart.getDate() + 7);
             renderScheduleGrid(trainerId);
+            hideConfirmation();
         }
 
         function goToCurrentWeek(trainerId) {
             currentWeekStart = setToStartOfWeek(new Date());
             renderScheduleGrid(trainerId);
+            hideConfirmation();
         }
 
         function formatDateShort(date) {
-            return date.toLocaleDateString('es-ES', {
-                day: '2-digit',
-                month: '2-digit'
-            });
+            return date.toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit' });
         }
+
+        // AGREGADO: Capturar nombre del cliente del formulario para WhatsApp
+        document.addEventListener('DOMContentLoaded', function() {
+            const nameInput = document.querySelector('input[name="Name"]');
+            if (nameInput) {
+                nameInput.addEventListener('input', function() {
+                    appointmentData.clientName = this.value;
+                });
+            }
+        });
     </script>
 }
-

@@ -9,69 +9,67 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Prototipo180
 build_property.RootNamespace = Prototipo180
-build_property.ProjectDir = C:\Users\Felip\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\
+build_property.ProjectDir = C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\Felip\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180
+build_property.MSBuildProjectDirectory = C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180
 build_property._RazorSourceGeneratorDebug = 
-build_property.EffectiveAnalysisLevelStyle = 8.0
-build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Account/Login.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Account/Profile.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Account/Profile.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxQcm9maWxlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Account/Register.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Calendar.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Calendar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FsZW5kYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Index.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Logout.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Logout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9nb3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Payment.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Payment.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGF5bWVudC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Services.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Services.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2VydmljZXMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_Error.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9FcnJvci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_LoginPartial.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_LoginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/_ViewImports.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/_ViewStart.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Felip/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_Layout.cshtml]
+[C:/Users/Computer/OneDrive - Universidad Santo Tomás/2025 II/Prototipo 180/Backend/Prototipo180/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-wbbtfvgrje

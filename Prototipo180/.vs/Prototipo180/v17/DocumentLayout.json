@@ -1,146 +1,150 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\",
+  "WorkspaceRootPath": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\calendar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\calendar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\calendar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\calendar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\calendar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\calendar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\services\\icalendarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:services\\icalendarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\services\\calendarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\services\\calendarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:services\\calendarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\services\\calendarserviceproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:services\\calendarserviceproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\services\\icalendarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:services\\icalendarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\services\\calendarserviceproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:services\\calendarserviceproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|P:\\Descargas\\service-account.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|P:\\Descargas\\client_secret_585590439469-1rq71bd6qlafiog41e73ohdf3tnv1obq.apps.googleusercontent.com.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\prototipo180.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\prototipo180.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:prototipo180.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\shared\\_error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\shared\\_error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\shared\\_error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\pages\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:pages\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\felip\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|c:\\users\\computer\\onedrive - universidad santo tom\u00E1s\\2025 ii\\prototipo 180\\backend\\prototipo180\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{401A87CE-11EE-4137-8306-0E95EA2A562D}|Prototipo180.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -151,69 +155,82 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CalendarServiceProxy.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarServiceProxy.cs",
-              "RelativeDocumentMoniker": "Services\\CalendarServiceProxy.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarServiceProxy.cs",
-              "RelativeToolTip": "Services\\CalendarServiceProxy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T21:03:29.81Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Logout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Logout.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml",
-              "RelativeToolTip": "Pages\\Logout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Calendar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Calendar.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml",
+              "RelativeToolTip": "Pages\\Calendar.cshtml",
+              "ViewState": "AQIAAJwBAAAAAAAAAAAjwK8BAAAGAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-20T19:26:38.455Z",
+              "WhenOpened": "2025-08-20T14:52:40.552Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Logout.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Logout.cshtml.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml.cs",
-              "RelativeToolTip": "Pages\\Logout.cshtml.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAcwCwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T19:26:12.445Z",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AQIAAOQAAAAAAAAAAAAcwC0BAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T14:41:22.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAACIAAAAAAAAAAAAnwDAAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T14:45:51.116Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Calendar.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Calendar.cshtml.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml.cs",
               "RelativeToolTip": "Pages\\Calendar.cshtml.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAmwCcAAAAAAAAAAAAAAA==",
+              "ViewState": "AQIAAGcAAAAAAAAAAAAwwHkAAAAcAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-20T15:07:41.467Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
+              "Title": "CalendarService.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarService.cs",
+              "RelativeDocumentMoniker": "Services\\CalendarService.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarService.cs",
+              "RelativeToolTip": "Services\\CalendarService.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAwwEkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T20:19:38.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ICalendarService.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\ICalendarService.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\ICalendarService.cs",
               "RelativeDocumentMoniker": "Services\\ICalendarService.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\ICalendarService.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\ICalendarService.cs",
               "RelativeToolTip": "Services\\ICalendarService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-19T20:33:58.562Z",
               "EditorCaption": ""
@@ -221,23 +238,123 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CalendarService.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarService.cs",
-              "RelativeDocumentMoniker": "Services\\CalendarService.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarService.cs",
-              "RelativeToolTip": "Services\\CalendarService.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAwwEoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T20:19:38.384Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-19T14:44:11.62Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Pages\\Account\\Register.cshtml",
+              "ViewState": "AQIAAIIAAAAAAAAAAAAswJkAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T17:45:59.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Account\\Login.cshtml",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAswJIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T14:40:10.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T14:41:03.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\css\\styles.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\styles.css",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\css\\styles.css",
+              "RelativeToolTip": "wwwroot\\css\\styles.css",
+              "ViewState": "AQIAAJAAAAAAAAAAAAAAwJ4AAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-19T14:43:07.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml",
+              "RelativeToolTip": "Pages\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T19:26:38.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "main.js",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\js\\main.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\main.js",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\js\\main.js",
+              "RelativeToolTip": "wwwroot\\js\\main.js",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAswNQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-19T14:43:17.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:43:46.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:05:01.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Data\\ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Data\\ApplicationDbContext.cs",
               "RelativeToolTip": "Data\\ApplicationDbContext.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -245,89 +362,67 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-19T14:44:11.62Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Logout.cshtml.cs",
+              "RelativeToolTip": "Pages\\Logout.cshtml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwCwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T14:43:46.293Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T19:26:12.445Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Calendar.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Calendar.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Calendar.cshtml",
-              "RelativeToolTip": "Pages\\Calendar.cshtml",
-              "ViewState": "AgIAAI8CAAAAAAAAAAAAwLICAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-20T14:52:40.552Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Error.cshtml.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:58:42.823Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
+              "Title": "CalendarServiceProxy.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarServiceProxy.cs",
+              "RelativeDocumentMoniker": "Services\\CalendarServiceProxy.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Services\\CalendarServiceProxy.cs",
+              "RelativeToolTip": "Services\\CalendarServiceProxy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:03:29.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "service-account.json",
               "DocumentMoniker": "P:\\Descargas\\service-account.json",
               "ToolTip": "P:\\Descargas\\service-account.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABpAQAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-20T20:24:52.977Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T20:24:52.977Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACwAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-19T14:45:51.116Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 19,
               "Title": "client_secret_585590439469-1rq71bd6qlafiog41e73ohdf3tnv1obq.apps.googleusercontent.com.json",
               "DocumentMoniker": "P:\\Descargas\\client_secret_585590439469-1rq71bd6qlafiog41e73ohdf3tnv1obq.apps.googleusercontent.com.json",
               "ToolTip": "P:\\Descargas\\client_secret_585590439469-1rq71bd6qlafiog41e73ohdf3tnv1obq.apps.googleusercontent.com.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-20T16:44:08.07Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T16:44:08.07Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "Prototipo180.csproj",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
               "RelativeDocumentMoniker": "Prototipo180.csproj",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Prototipo180.csproj",
               "RelativeToolTip": "Prototipo180.csproj",
               "ViewState": "AQIAAAAAAAAAAAAAAAAswCkAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -335,31 +430,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml.cs",
-              "RelativeToolTip": "Pages\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T15:05:01.606Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Index.cshtml",
-              "RelativeToolTip": "Pages\\Index.cshtml",
-              "ViewState": "AgIAADkBAAAAAAAAAAASwE8BAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-19T14:41:22.72Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "Microsoft.Common.CurrentVersion.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
@@ -371,35 +442,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Account\\Register.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml",
-              "RelativeToolTip": "Pages\\Account\\Register.cshtml",
-              "ViewState": "AQIAACkAAAAAAAAAAAAqwDcAAAA5AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-19T17:45:59.499Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "styles.css",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\css\\styles.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\styles.css",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\css\\styles.css",
-              "RelativeToolTip": "wwwroot\\css\\styles.css",
-              "ViewState": "AQIAAPYEAAAAAAAAAAAQwFEFAAAeAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-08-19T14:43:07.971Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 26,
               "Title": "BookingController.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\BookingController.cs",
               "RelativeDocumentMoniker": "Controllers\\BookingController.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\BookingController.cs",
               "RelativeToolTip": "Controllers\\BookingController.cs",
               "ViewState": "AQIAAFQAAAAAAAAAAAAcwGwAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -407,11 +454,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "Booking.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Booking.cs",
               "RelativeDocumentMoniker": "Models\\Booking.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Booking.cs",
               "RelativeToolTip": "Models\\Booking.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -419,23 +466,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_LoginPartial.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_LoginPartial.cshtml",
-              "RelativeToolTip": "Pages\\Shared\\_LoginPartial.cshtml",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-19T14:41:03.091Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "ApplicationUser.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ApplicationUser.cs",
               "RelativeToolTip": "Models\\ApplicationUser.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -443,11 +478,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "Payment.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Payment.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Payment.cs",
               "RelativeDocumentMoniker": "Models\\Payment.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\Payment.cs",
               "RelativeToolTip": "Models\\Payment.cs",
               "ViewState": "AQIAAAoAAAAAAAAAAAAcwCIAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -455,11 +490,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 23,
               "Title": "Register.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Account\\Register.cshtml.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Register.cshtml.cs",
               "RelativeToolTip": "Pages\\Account\\Register.cshtml.cs",
               "ViewState": "AQIAAD8AAAAAAAAAAAAcwFcAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -467,23 +502,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Account\\Login.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml",
-              "RelativeToolTip": "Pages\\Account\\Login.cshtml",
-              "ViewState": "AQIAABsAAAAAAAAAAAAAAC8AAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-19T14:40:10.097Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 24,
               "Title": "Profile.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Profile.cshtml",
               "RelativeDocumentMoniker": "Pages\\Account\\Profile.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Profile.cshtml",
               "RelativeToolTip": "Pages\\Account\\Profile.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -491,11 +514,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "_Error.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Error.cshtml",
               "RelativeDocumentMoniker": "Pages\\Shared\\_Error.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Error.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Shared\\_Error.cshtml",
               "RelativeToolTip": "Pages\\Shared\\_Error.cshtml",
               "ViewState": "AQIAAAIAAAAAAAAAAAAQwBoAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -503,11 +526,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 30,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\User.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\User.cs",
               "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\User.cs",
               "RelativeToolTip": "Models\\User.cs",
               "ViewState": "AQIAAAgAAAAAAAAAAAAcwA8AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -515,11 +538,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 31,
               "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Models\\ErrorViewModel.cs",
               "RelativeToolTip": "Models\\ErrorViewModel.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAeAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -527,23 +550,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "main.js",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\js\\main.js",
-              "RelativeDocumentMoniker": "wwwroot\\js\\main.js",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\wwwroot\\js\\main.js",
-              "RelativeToolTip": "wwwroot\\js\\main.js",
-              "ViewState": "AQIAABgAAAAAAAAAAAAAAEUAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-08-19T14:43:17.782Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\_ViewImports.cshtml",
               "RelativeToolTip": "Pages\\_ViewImports.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -551,11 +562,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "Login.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Account\\Login.cshtml.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Account\\Login.cshtml.cs",
               "RelativeToolTip": "Pages\\Account\\Login.cshtml.cs",
               "ViewState": "AQIAAAkAAAAAAAAAAAAswCAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -563,11 +574,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "Payment.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Payment.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Payment.cshtml",
               "RelativeDocumentMoniker": "Pages\\Payment.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Payment.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Payment.cshtml",
               "RelativeToolTip": "Pages\\Payment.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -575,11 +586,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "Services.cshtml",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Services.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Services.cshtml",
               "RelativeDocumentMoniker": "Pages\\Services.cshtml",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Services.cshtml",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Pages\\Services.cshtml",
               "RelativeToolTip": "Pages\\Services.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -587,11 +598,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "AccountController.cs",
-              "DocumentMoniker": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
-              "ToolTip": "C:\\Users\\Felip\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Computer\\OneDrive - Universidad Santo Tom\u00E1s\\2025 II\\Prototipo 180\\Backend\\Prototipo180\\Controllers\\AccountController.cs",
               "RelativeToolTip": "Controllers\\AccountController.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

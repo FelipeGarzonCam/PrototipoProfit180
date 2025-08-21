@@ -1,90 +1,114 @@
-﻿@* Pages/Shared/_Layout.cshtml — versión corregida *@
+﻿@* Pages/Shared/_Layout.cshtml *@
+@{
+    // --- NUEVO: Bloque para detectar la página actual ---
+    // Obtenemos la ruta de la solicitud actual (ej: "/Account/Login")
+    var currentPath = Context.Request.Path.ToString();
+    // Verificamos si la ruta corresponde a las páginas de autenticación
+    bool isAuthPage = currentPath.Equals("/Account/Login", StringComparison.OrdinalIgnoreCase) ||
+                      currentPath.Equals("/Account/Register", StringComparison.OrdinalIgnoreCase);
+}
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Profit 180</title>
 
-    <title>@ViewData["Title"] - Transforma tu vida 180°</title>
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 
-    <!-- Fuentes -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <!-- Estilos principales -->
+    <link rel="stylesheet" href="~/css/styles.css" asp-append-version="true">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-
-    <!-- CSS personalizado -->
-    <link rel="stylesheet"
-          href="~/css/styles.css"
-          asp-append-version="true" />
+    <!-- Íconos de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
-    <!-- ======= HEADER ======= -->
+    <!-- ===================== HEADER ===================== -->
     <header class="site-header">
-        <div class="container">
-            <nav class="nav-container">
-                <!-- Logo -->
-                <a asp-page="/Index" class="logo">
-                    <img src="~/images/logoprofitverde.webp"
-                         alt="180° Logo"
-                         class="logo-img--small" />
-                    <span class="logo-text">Transforma tu vida 180°</span>
-                </a>
+        <div class="nav-container container">
+            <!-- Logo -->
+            <a class="logo" asp-page="/Index">
+                <img src="~/images/logoprofitblanco.webp" alt="Profit 180" class="logo-img--small">
+                <span class="logo-text">Profit 180</span>
+            </a>
 
-                <!-- Navegación -->
-                <div class="nav-menu">
-                    <a asp-page="/Index">Inicio</a>
-                    <a asp-page="/Services">Servicios</a>
-                    <a asp-page="/Booking">Reservar</a>
-                    <partial name="_LoginPartial" />
-                    @if (User.Identity.IsAuthenticated)
+            <!-- Botón de menú móvil -->
+            <button class="mobile-toggle" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
+
+            <!-- Navegación principal -->
+            <nav class="nav-menu" aria-label="Navegación principal">
+                <a asp-page="/Index" asp-fragment="servicios">Servicios</a>
+                <a asp-page="/Index" asp-fragment="equipo">Entrenadores</a>
+
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <span class="user-greeting" style="color:#71e40d !important">Hola, @(User.Claims.FirstOrDefault(c => c.Type == System.Security.Claims.ClaimTypes.GivenName)?.Value ?? User.Identity.Name.Split('@')[0])</span>
+                    <a asp-page="/Calendar" class="btn" style="background-color:#71e40d !important">Reservar Cita</a>
+                    <form asp-page="/Account/Logout" method="post" style="display: inline;">
+                        <button type="submit" class="btn" style="background-color:#fff">Cerrar Sesión</button>
+                    </form>
+                }
+                else
+                {
+                    // --- MODIFICADO: Condición para ocultar botones ---
+                    // Solo muestra los botones si NO estamos en una página de autenticación
+                    if (!isAuthPage)
                     {
-                        <a href="/Logout?returnUrl=/" class="btn btn-danger">Cerrar Sesión</a>
+                        <a class="btn" href="Index#cta" style="background-color:#71e40d !important">Empieza Ahora</a>
+                        <a class="btn btn-ghost" asp-page="/Account/Login">Iniciar Sesión</a>
                     }
-                </div>
-
-
-                <!-- Botón móvil -->
-                <button class="mobile-toggle" aria-label="Menú">☰</button>
+                }
             </nav>
         </div>
     </header>
 
     <!-- ======= CONTENIDO ======= -->
-    <main role="main">
+    <main>
         @RenderBody()
     </main>
 
-    <!-- ======= FOOTER ======= -->
+    <!-- ===================== FOOTER ===================== -->
     <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <h4>Transforma tu vida 180°</h4>
-                    <p>Planes integrales de entrenamiento, nutrición y psicología</p>
-                </div>
-
-                <div>
-                    <h4>Enlaces</h4>
-                    <a asp-page="/Index">Inicio</a>
-                    <a asp-page="/Services">Servicios</a>
-                    <a asp-page="/Booking">Reservar</a>
-                </div>
-
-                <div>
-                    <h4>Contacto</h4>
-                    <p><i class="fab fa-whatsapp"></i> WhatsApp</p>
-                    <p><i class="fab fa-instagram"></i> Instagram</p>
-                </div>
+        <div class="container footer-grid">
+            <!-- Columna 1 -->
+            <div class="footer-col">
+                <img src="~/images/logoprofitblanco.webp" alt="Profit 180" class="logo-img--small">
+                <p>Transformamos vidas a través del ejercicio, la nutrición y acompañamiento profesional.</p>
             </div>
+
+            <!-- Columna 2 -->
+            <div class="footer-col">
+                <h4>Enlaces</h4>
+                <a asp-page="/Index" asp-fragment="servicios">Servicios</a><br>
+                <a asp-page="/Index" asp-fragment="equipo">Equipo</a>
+            </div>
+
+            <!-- Columna 3 -->
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p>+57 300 123 4567</p>
+                <p>info@profit180.com</p>
+            </div>
+
+            <!-- Columna 4 -->
+            <div class="footer-col">
+                <h4>Horarios</h4>
+                <p>Lun - Vie: 6:00 AM - 10:00 PM</p>
+            </div>
+        </div>
+
+        <!-- Derechos reservados -->
+        <div class="copyright">
+            <p>© <span id="year"></span> Profit 180</p>
         </div>
     </footer>
 
-    <!-- JS personalizado -->
-    <script src="~/js/main.js"
-            asp-append-version="true"></script>
+    <!-- Script principal -->
+    <script src="~/js/main.js" asp-append-version="true"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 
     @await RenderSectionAsync("Scripts", required: false)
 </body>

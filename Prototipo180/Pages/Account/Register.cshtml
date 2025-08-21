@@ -3,6 +3,155 @@
 @{
     ViewData["Title"] = "Registro de Usuario";
 }
+<style>
+    /* Estilos Generales de la Sección de Autenticación */
+    .auth-section {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    /* Tarjeta de Autenticación (Efecto Glassmorphism) */
+    .auth-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        padding: 40px;
+        max-width: 650px; /* Un poco más ancho para el formulario de registro */
+        width: 100%;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        animation: slideUp 0.6s ease-out forwards;
+    }
+
+        .auth-card h2 {
+            color: var(--text, #ffffff);
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+    /* Fila para múltiples campos (Nombre y Apellido) */
+    .form-row {
+        display: flex;
+        gap: 20px; /* Espacio entre los campos */
+    }
+
+        .form-row .form-group {
+            flex: 1; /* Cada grupo de formulario ocupa el mismo espacio */
+        }
+
+    /* Estilos para los Grupos de Formulario */
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-label {
+        color: var(--muted, #e0e0e0);
+        font-weight: 500;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    .form-control {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: var(--text, #ffffff);
+        padding: 15px;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+
+        .form-control::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .form-control:focus {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(113, 228, 13, 0.8);
+            box-shadow: 0 0 0 3px rgba(113, 228, 13, 0.2);
+            outline: none;
+        }
+
+    /* Botón de Registro */
+    .btn-register {
+        width: 100%;
+        background: rgba(113, 228, 13, 0.8);
+        color: #0D1B2A;
+        border: none;
+        padding: 15px 25px;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 15px;
+    }
+
+        .btn-register:hover {
+            background: rgba(113, 228, 13, 1);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(113, 228, 13, 0.25);
+        }
+
+    /* Enlaces Inferiores */
+    .auth-links {
+        text-align: center;
+        margin-top: 20px;
+        color: var(--muted, #e0e0e0);
+    }
+
+        .auth-links a {
+            color: rgba(113, 228, 13, 0.8);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+            .auth-links a:hover {
+                color: rgba(113, 228, 13, 1);
+                text-decoration: underline;
+            }
+
+    /* Mensajes de Validación */
+    .validation-message, .validation-summary ul {
+        color: #e74c3c;
+        font-size: 0.9rem;
+        padding-top: 5px;
+        list-style: none; /* Quita los bullets del validation summary */
+        padding-left: 0;
+    }
+
+    /* Animación de entrada */
+    @@keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Responsividad para móviles */
+    @@media (max-width: 576px) {
+        .form-row {
+            flex-direction: column; /* Apila los campos en vertical */
+            gap: 0; /* Remueve el espacio, ya que form-group tiene margin-bottom */
+        }
+
+        .auth-card {
+            padding: 25px;
+        }
+    }
+</style>
 
 <div class="auth-section">
     <!-- Clase existente en tu CSS para centrar y estilizar auth -->

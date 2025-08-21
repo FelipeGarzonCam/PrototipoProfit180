@@ -10,11 +10,9 @@ C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Back
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Azure.Identity.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Google.Apis.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Google.Apis.Auth.dll
-C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Google.Apis.Auth.AspNetCore3.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Google.Apis.Calendar.v3.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Google.Apis.Core.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Humanizer.dll
-C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
 C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
@@ -311,3 +309,4 @@ C:\Users\Felip\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend
 C:\Users\Felip\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\obj\Debug\net8.0\Prototipo180.pdb
 C:\Users\Felip\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\obj\Debug\net8.0\Prototipo180.genruntimeconfig.cache
 C:\Users\Felip\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\obj\Debug\net8.0\ref\Prototipo180.dll
+C:\Users\Computer\OneDrive - Universidad Santo Tomás\2025 II\Prototipo 180\Backend\Prototipo180\bin\Debug\net8.0\Credentials\profit180-sa.json

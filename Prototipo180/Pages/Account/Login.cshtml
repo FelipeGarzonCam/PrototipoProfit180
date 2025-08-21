@@ -3,6 +3,147 @@
 @{
     ViewData["Title"] = "Iniciar Sesión";
 }
+<style>
+    /* Estilos Generales de la Sección de Autenticación */
+    .auth-section {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        /* El fondo oscuro/gradiente principal debería estar en el layout o el body global */
+    }
+
+    /* Tarjeta de Autenticación (Efecto Glassmorphism) */
+    .auth-card {
+        background: rgba(255, 255, 255, 0.05); /* Fondo de cristal semi-transparente */
+        backdrop-filter: blur(10px); /* Efecto de desenfoque para el fondo */
+        border-radius: 15px; /* Bordes redondeados */
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); /* Sombra suave para dar profundidad */
+        padding: 40px;
+        max-width: 450px; /* Un ancho adecuado para un formulario de login */
+        width: 100%;
+        border: 1px solid rgba(255, 255, 255, 0.1); /* Borde sutil */
+        animation: slideUp 0.6s ease-out forwards; /* Animación de entrada */
+    }
+
+        .auth-card h2 {
+            color: var(--text, #ffffff); /* Color de texto principal (blanco por defecto) */
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+    /* Estilos para los Grupos de Formulario */
+    .form-group {
+        margin-bottom: 20px;
+        position: relative;
+    }
+
+        .form-group label {
+            color: var(--muted, #e0e0e0); /* Color de texto secundario (gris claro) */
+            font-weight: 500;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+    .form-control {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: var(--text, #ffffff);
+        padding: 15px;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+
+        .form-control:focus {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(113, 228, 13, 0.8); /* Verde primario al enfocar */
+            box-shadow: 0 0 0 3px rgba(113, 228, 13, 0.2); /* Resplandor sutil */
+            outline: none;
+        }
+
+    /* Checkbox "Recordarme" */
+    .form-group .checkbox {
+        display: flex;
+        align-items: center;
+        margin-top: 5px;
+    }
+
+        .form-group .checkbox label {
+            color: var(--muted, #e0e0e0);
+            margin-bottom: 0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-group .checkbox input {
+            margin-right: 10px;
+            /* Estilos personalizados para el checkbox si se desea */
+        }
+
+    /* Botón Principal */
+    .auth-card .btn {
+        width: 100%;
+        background: rgba(113, 228, 13, 0.8); /* Verde Profit 180 */
+        color: #0D1B2A; /* Texto oscuro para alto contraste */
+        border: none;
+        padding: 15px 25px;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 10px;
+    }
+
+        .auth-card .btn:hover {
+            background: rgba(113, 228, 13, 1); /* Verde más intenso al pasar el mouse */
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(113, 228, 13, 0.25);
+        }
+
+    /* Enlaces Inferiores */
+    .auth-links {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+        .auth-links a {
+            color: rgba(113, 228, 13, 0.8); /* Verde Profit 180 */
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+            .auth-links a:hover {
+                color: rgba(113, 228, 13, 1);
+                text-decoration: underline;
+            }
+
+    /* Mensajes de Validación */
+    .text-danger, .validation-message {
+        color: #e74c3c; /* Rojo para errores */
+        font-size: 0.9rem;
+        padding-top: 5px;
+    }
+
+    /* Animación de entrada */
+    @@keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
 
 <section class="auth-section">
     <div class="container">
